@@ -1,0 +1,57 @@
+﻿#library{margin-left:auto;margin-right:12px;border:1px solid #fff4;background:#221914aa;backdrop-filter:blur(14px);height:38px;font-size:14px;padding:0 15px}
+#cast{width:min(1020px,94vw);border:1px solid #ffdfac40;border-radius:24px;color:#fff8ec;background:#251f1bfa;padding:24px;box-shadow:0 16px 80px #120c0866}
+#cast::backdrop{background:#160e0966;backdrop-filter:blur(10px)}
+#cast[open]{display:flex;flex-direction:column;max-height:94dvh}
+.filters{display:flex;gap:6px;margin-bottom:14px}
+.filters button{height:34px;padding:0 16px;font-size:14px;background:#ffffff0d}
+.filters button[aria-pressed=true]{background:#ffdfac;color:#412818;font-weight:600}
+.choices{display:grid;grid-auto-rows:max-content;align-content:start;min-height:0;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#ffffff40 transparent}
+.choices button[hidden]{display:none}
+.choices button:focus-visible{outline-offset:-4px}
+.heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.heading{font-weight:600;font-size:21px;margin-bottom:8px}
+.heading button{width:36px;height:36px;background:#fff1;font-size:24px;font-weight:400}
+.choices button{flex:1;min-width:0;position:relative;background:#ffffff08;display:flex;flex-direction:column;align-items:start;height:auto;overflow:hidden;padding:0 0 14px;border:1px solid #fff2;border-radius:16px;gap:4px}
+.choices button:hover{background:#fff1}
+.choices button[aria-pressed=true]{border-color:#ffda99;color:#ffda99}
+.choices button[aria-pressed=true]:after{content:'当前';position:absolute;right:8px;top:8px;padding:3px 9px;background:#ffe1ae;color:#452f20;font-size:12px;border-radius:15px}
+.choices img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 0;margin-bottom:8px}
+.choices button:is([data-actor=classic],[data-actor=studio]) img{clip-path:inset(0 0 0 0);object-fit:cover;scale:1.55;transform-origin:50% 23%;margin-bottom:8px}
+.choices .portrait{flex:none;width:100%;aspect-ratio:1.25;overflow:hidden;margin-bottom:8px}
+.choices b,.choices span{margin-left:14px}
+.choices span,#cast p{font-size:13px;color:#ded2c5}
+#cast p{margin:18px 0 0}
+.lan #room{background:#211c19;transform:none;filter:none;overflow:hidden}
+#portrait{position:absolute;left:50%;top:0;width:max(100vw,177.68vh);aspect-ratio:1672/941;transform:translateX(-50%);background:var(--scene) center/100% 100%;transition:transform .55s;transform-origin:50% 23%}
+.close #portrait{transform:translateX(-50%) scale(1.38)}
+#eyes,#lips{position:absolute;inset:0;opacity:0;background:var(--expression) center/100% 100%}
+#eyes{mask-image:radial-gradient(ellipse 2.2% 3.1% at 48.45% 26.9%,black 70%,transparent),radial-gradient(ellipse 2.2% 3.1% at 53.3% 26.8%,black 70%,transparent)}
+#lips{mask-image:radial-gradient(ellipse 2.45% 3.1% at 50.96% 35%,black 70%,transparent)}
+body[data-actor=kui] #eyes{mask-image:radial-gradient(ellipse 2.05% 2.8% at 48.3% 26.55%,black 70%,transparent),radial-gradient(ellipse 2.05% 2.8% at 52.8% 26%,black 70%,transparent)}
+body[data-actor=kui] #lips{mask-image:radial-gradient(ellipse 2.2% 2.75% at 50.85% 33.85%,black 70%,transparent)}
+body[data-actor=li] #eyes{mask-image:radial-gradient(ellipse 2% 2.75% at 48.35% 28.25%,black 70%,transparent),radial-gradient(ellipse 2% 2.75% at 52.75% 27.2%,black 70%,transparent)}
+body[data-actor=li] #lips{mask-image:radial-gradient(ellipse 2.05% 2.75% at 51.05% 34.75%,black 70%,transparent)}
+@media(min-width:661px) and (max-width:810px){.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:660px){.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.choices .portrait{aspect-ratio:1.35}#cast{max-height:92vh;overflow:auto}}
+body[data-actor=star]{--left-eye:48.5% 26.5%;--right-eye:52.95% 26.1%;--mouth:51% 33.9%}
+body[data-actor=gemini]{--left-eye:48.9% 25.5%;--right-eye:53.1% 25.1%;--mouth:51.35% 33%}
+body[data-actor=gpt]{--left-eye:47.95% 26.45%;--right-eye:52.55% 25.45%;--mouth:50.65% 34.2%}
+body[data-actor=claude]{--left-eye:48.35% 25.9%;--right-eye:52.8% 25%;--mouth:51.2% 33.35%}
+body:is([data-actor=star],[data-actor=gemini],[data-actor=gpt],[data-actor=claude]) #eyes{mask-image:radial-gradient(ellipse 2.1% 2.65% at var(--left-eye),black 70%,transparent),radial-gradient(ellipse 2.1% 2.65% at var(--right-eye),black 70%,transparent)}
+body:is([data-actor=star],[data-actor=gemini],[data-actor=gpt],[data-actor=claude]) #lips{mask-image:radial-gradient(ellipse 2.25% 2.75% at var(--mouth),black 72%,transparent)}
+body[data-actor=lalo] #eyes{mask-image:radial-gradient(ellipse 2.1% 2.85% at 48.35% 26.15%,black 68%,transparent),radial-gradient(ellipse 2.1% 2.85% at 52.85% 25.2%,black 68%,transparent)}
+body[data-actor=lalo] #lips{mask-image:radial-gradient(ellipse 2.85% 3.1% at 51.2% 33.85%,black 72%,transparent)}
+#rounded{position:absolute;inset:0;background-size:100% 100%;opacity:0}
+.lan #shade{background:linear-gradient(#150e0b55,transparent 18%,transparent 68%,#130e0abc)}
+.lan footer{gap:6px;bottom:1.5%}
+@media(min-width:700px) and (max-height:820px){
+ .lan footer{gap:3px;bottom:4px}
+ .lan nav{padding:4px}
+ .lan nav button{height:36px}
+ .lan footer #caption{padding:2px 12px;font-size:15px}
+}
+.lan #caption{font-size:16px;padding:5px 14px;background:#180f0ab0}
+.lan #caption b{font:600 16px "Microsoft YaHei",sans-serif}
+#note{text-align:center}
+@media(max-width:600px){#library{padding:0 9px;margin-right:5px;font-size:12px}#library svg,.brand em{display:none}#cast{padding:14px}.choices{gap:6px}.choices b,.choices span{margin-left:6px}.choices span{font-size:11px}nav button{padding:0 7px}#zoom{width:30px}#call svg{display:none}.lan #caption b{display:inline;margin-right:8px}}
+@media(min-aspect-ratio:2/1){#portrait{width:195vh}.lan #room{background:center/cover var(--scene)}}

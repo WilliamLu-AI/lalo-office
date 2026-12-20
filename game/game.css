@@ -1,0 +1,114 @@
+﻿#team,#invite,#binding{color:#fff4df;background:#231e1aed;border:1px solid #ffdfa638;box-shadow:0 18px 70px #10080052;backdrop-filter:blur(22px);border-radius:20px}
+#team,#invite{position:fixed;left:3%;top:92px;width:210px;padding:14px;z-index:4}
+#team div,#invite div,#binding .bar{display:flex;align-items:center;justify-content:space-between}
+#team strong{font-size:14px;padding-left:9px}
+#team section{max-height:44vh;overflow:auto;scrollbar-width:thin}
+#team button,#invite button{font-size:14px;height:36px;padding:0 10px;border-radius:10px}
+#team section button{justify-content:space-between;width:100%;margin:3px 0;overflow-wrap:anywhere}
+#team small,#manage,#binding small,#binding p{color:#cebca8}
+#team small{white-space:nowrap}
+#team #projectReview{width:100%;border-top:1px solid #ffffff20;color:#ffdb98;margin-top:6px;font-size:13px}
+#team section button[data-status=waiting_approval]{background:#82501c66}
+#team [data-status=waiting_approval] small{color:#ffd080}
+#team [data-status=completed] small{color:#95e4ba}
+#team [data-status=failed] small{color:#ffaa9e}
+#team [data-status=running] small{color:#a0d4ff}
+#team section button[data-status]{height:auto;min-height:36px;gap:5px}
+#team button[aria-pressed=true]{color:#ffda96;background:#f9c48220}
+#invite{top:auto;bottom:26%;width:254px;background:#30251bf5}
+#invite p{font-size:14px;overflow-wrap:anywhere;max-height:100px;overflow:auto}
+#accept,#binding #save{background:#ffda9f;color:#342417;font-weight:600}
+#binding{width:min(824px,94vw);max-height:92vh;padding:23px 32px;scrollbar-width:thin;background:linear-gradient(135deg,#352a23fa,#191614fc);border-radius:26px}
+#binding::backdrop{background:#120d096b;backdrop-filter:blur(6px)}
+#binding .bar span{font:600 12px Georgia;letter-spacing:3px;color:#edc991}
+#binding h1{font-size:26px;letter-spacing:1px;margin:0}
+#binding p{font-size:13px;margin:6px 0 20px}
+#binding .columns{display:grid;grid-template-columns:37% 1fr;gap:28px}
+#binding .preview{display:flex;flex-direction:column;gap:10px;min-width:0}
+#binding .preview{position:relative}
+#face{clip-path:inset(0 0 25% round 14px)}
+#binding #appearance{position:absolute;bottom:0}
+#binding .preview:has(#face[src*="preview"]) #face{height:119%;position:absolute;top:0;min-height:0}
+#binding .preview #face:not([src*="preview"]){clip-path:none;margin-bottom:50px}
+#face{width:100%;height:0;flex:1;min-height:240px;border-radius:16px;object-fit:cover;object-position:center 38%}
+#binding .fields,#binding label{display:flex;flex-direction:column;gap:6px;font-size:13px;min-width:0}
+#binding .fields{gap:10px}
+#binding input,#binding select{color:#fff4e2;padding:9px 11px;border:1px solid #fff2;border-radius:9px;min-width:0;background:#191513;width:100%;font:14px "Microsoft YaHei",sans-serif}
+#binding :focus-visible{outline:2px solid #f0bf75;outline-offset:2px}
+#binding .pair,#filters{display:flex;gap:10px}
+#binding .pair label{flex:1}
+#filters:has(#query:not([hidden])) #tool{width:34%}
+#picker{min-width:0}
+#windows{position:relative;max-height:clamp(108px,19vh,196px);overflow:auto;scrollbar-width:thin;margin-top:6px;border-radius:10px;background:#191513}
+#binding #windows label{display:grid;grid-template-columns:16px minmax(0,1fr) auto;align-items:center;gap:10px;padding:8px 11px;cursor:pointer;border-bottom:1px solid #ffffff0d}
+#windows label:hover{background:#ffffff0b}
+#windows label:has(:checked){background:#ffda9622;color:#ffda96;box-shadow:inset 3px 0 #ffd597}
+#binding #windows input{accent-color:#ffda96;margin:0}
+#windows strong,#windows small{display:block;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+#windows strong{font-weight:500;line-height:20px}
+#windows time,#windows small{font-size:11px;color:#cebca8;font-variant-numeric:tabular-nums}
+#binding #path:empty{display:none}
+#binding:has(#picker:not([hidden])) .fields{gap:7px}
+#binding:has(#picker:not([hidden])) .preview{max-height:510px}
+#binding:has(#picker:not([hidden])){padding-block:14px}
+#binding #bindingForm .bar{margin-top:8px}
+#binding #warning:empty{display:none}
+#binding #bindingForm input:not([type=radio]),#binding #bindingForm select{padding-block:7px}
+#binding:has(#picker:not([hidden])) p{margin-bottom:12px}
+#binding:has(#picker:not([hidden])) .bar:last-child{position:sticky;bottom:-14px;background:#241e1b;padding:6px 0;z-index:1}
+#binding #isolation{flex-direction:row;align-items:center}
+#binding #isolate{width:auto}
+#binding #tool{max-width:150px}
+#binding #path{user-select:text;overflow-wrap:anywhere;max-height:70px;overflow:auto}
+#binding #warning{margin:12px 0;color:#ffb698}
+#binding #save{margin-left:auto}
+#binding #dismiss{font-size:24px;width:36px;height:36px}
+#binding button:disabled{opacity:.48}
+#summaryText{max-height:26vh;overflow:auto}
+body:has(#desk:not([hidden])) footer{width:calc(100% - 365px)}
+body:has(#desk:not([hidden])) #caption{max-width:min(680px,58vw)}
+@media(max-width:1250px){#team{width:185px}#team button,nav button{font-size:13px;padding:0 10px}#note{max-width:600px;text-align:center}}
+
+
+/* Match both renderers to the same 1672x941 room and its foreground furniture. */
+.game:not(.lan) #room{background:url(/media/office-empty.png) center top/cover;filter:none;transform:none}
+.game:not(.lan) #shade:before{content:"";position:absolute;inset:0;background:url(/media/office-empty.png) center top/cover;clip-path:inset(max(78.4vh,44.12vw) 0 0)}
+.game:not(.lan) #stage{filter:brightness(1.04) saturate(.98)}
+body.game #scene[data-view=meeting] .set{background:#231d18 url(/media/boardroom.png) center/100% 100% no-repeat}
+body.game #scene[data-view=meeting] #display{left:22.4%;width:67.8%;top:10.9%;height:56.8%;border:0;box-shadow:none;border-radius:0;background:transparent;padding-left:12.6%;padding-right:2%}
+body.game #scene[data-view=meeting] #presenter{mask-image:none;z-index:1}
+body.game #scene[data-view=meeting] #stage{left:-36%;top:16%}
+body.game #scene[data-view=meeting] .set:after{content:"";pointer-events:none;position:absolute;inset:0;background:url(/media/boardroom.png) center/100% 100%;clip-path:polygon(0 71%,7% 71%,8% 70%,12% 69%,13% 69.7%,14% 73%,16.2% 86%,30% 78%,72% 78%,100% 94%,100% 100%,0 100%);z-index:2}
+body.game #scene:not(.kuiStanding)[data-view=meeting] #portrait{background:var(--meeting-person) center/100% 100%;mask-image:none;left:50%;width:100%;height:100%;top:0;transform:translateX(-50%);clip-path:inset(0 66% 0 0)}
+body.game #scene:not(.kuiStanding) #portrait #eyes{inset:0;width:46%;height:46%;left:-6.54%;top:21.6%}
+body.game #scene:not(.kuiStanding) #portrait #lips{inset:0;width:46%;height:46%;left:-6.55%;top:21.98%}
+body.game #scene.kuiStanding[data-view=meeting] #presenter{height:80%;bottom:9%;left:15%}
+body.game #scene.kuiStanding #presenter:before{display:none}
+body.game #scene:not(.kuiStanding) #presenter:has(#portrait){z-index:0}
+body.game #scene[data-view=meeting] #display{z-index:1}
+body.game #scene[data-view=meeting] #presenter:has(#stage){z-index:2}
+body.game #scene[data-view=meeting] .set:after{z-index:3}
+body.game #scene[data-view=meeting] :is(#briefCaption,#slideNav,#inquiry,#leaveScene,#sceneLabel,#stopSpeech){z-index:4}
+
+#lookupList{max-height:30vh;overflow:auto;user-select:text}#lookupText{max-height:21vh;overflow:auto}#lookup strong{font-size:15px;color:#ffdeaa}
+
+#team #traceToggle{border-top:1px solid #ffffff21;color:#ffdb9c;width:100%;margin-top:8px;font-size:13px}
+#tracePanel{width:min(840px,92vw);height:min(780px,85vh);border:1px solid #ffdb9c42;border-radius:22px;padding:22px 28px;background:#231d19;color:#fff6e6;user-select:text}
+#tracePanel[open]{display:flex;flex-direction:column;gap:12px}
+#tracePanel::backdrop{background:#130d09a6;backdrop-filter:blur(6px)}
+#tracePanel header{position:static;font-size:20px}
+#tracePanel :is(small,p){margin:0;color:#cfbda4;font-size:13px}
+#tracePanel button{background:#fff1;height:34px;font-size:13px}
+.traceTools{display:flex;align-items:center;gap:12px}
+#traceFilter{flex:1;background:#171311;color:inherit;border:1px solid #fff2;border-radius:10px;padding:10px}
+#traceRows{overflow:auto;scrollbar-width:thin;flex:1}
+#traceRows article{padding:12px 0;border-top:1px solid #fff2;white-space:pre-wrap;overflow-wrap:anywhere}
+#traceRows article div{margin-top:4px}
+#traceRows [data-kind^=老板] div{color:#ffcf83}
+#traceRows [data-kind$=失败] div,#traceRows [data-kind$=异常] div{color:#ffab99}
+
+#binding details summary,#workSettings summary{cursor:pointer;color:#ffda9f}
+#binding details[open] label{margin-top:8px}
+#binding #folderName{margin-left:8px;overflow-wrap:anywhere}
+#team small{min-width:0;overflow:hidden;text-overflow:ellipsis}
+#tracePanel .traceTools{flex-wrap:wrap}

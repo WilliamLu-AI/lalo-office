@@ -1,0 +1,13 @@
+﻿#team #materialRoom{width:100%;border-top:1px solid #ffffff20;margin-top:6px;color:#ffdb98}
+#scene[data-preparing] :is(#slideNav,#briefCaption,#inquiry){display:none!important}
+#display .materials{margin:auto 0;overflow:auto;font-size:1.18cqw;color:#f5f7ff;line-height:1.5}
+#display .materials small{color:#a6c5df;letter-spacing:.1em}
+#display .materials h2{font-size:2.2cqw;margin:.4cqw 0}
+#display .materials p{margin:.6cqw 0 1.2cqw;color:#ffe3b2}
+#display .materials :is(div,form,section){display:flex;gap:.5cqw;flex-wrap:wrap;margin:.65cqw 0}
+#display .materials button,#display .materials input{height:auto;font-size:1.1cqw;padding:.7cqw .95cqw;background:#eaf2ff17;border:1px solid #b7d8ff45;color:#fff;border-radius:.55cqw}
+#display .materials input{min-width:0;flex:1;background:#07152599}
+#display .materials input::placeholder{color:#b4c6d9}
+#display .materials button:hover,#display .materials form button{background:#ffdb9f;color:#352512}
+#display .materials section button{background:transparent;color:#ffdb9f;border:0;padding:.35cqw}
+#display .projectedImage{width:100%;min-height:0;flex:1;object-fit:contain;cursor:zoom-in}

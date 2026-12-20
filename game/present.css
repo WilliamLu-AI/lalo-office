@@ -1,0 +1,110 @@
+﻿.meetingWork{position:absolute;top:2.6%;left:50%;transform:translateX(-50%);font-size:clamp(11px,1vw,16px);color:#a7f1ca;background:#122b24dd;padding:5px 16px;border-radius:24px}
+.meetingWork:empty,#scene[data-view=decision] .meetingWork{display:none}
+@media(max-width:800px){.meetingWork{top:8%;left:2%;transform:none}}
+#scene[data-view=decision] :is(#briefCaption,#inquiry,#presenter){display:none}
+#scene[data-view=meeting]{background:#100e0d}
+#scene[data-view=meeting] .set{overflow:hidden;background-image:linear-gradient(0deg,#100c0aeb,#130e0911 35%,#130e0933),url(/media/office.png)}
+#presenter{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#presenter #stage{position:absolute;left:-36%;top:0;width:100%!important;height:100%!important;pointer-events:none}
+#presenter:has(#stage){z-index:1}
+#presenter #portrait{width:100%;left:17%;top:0;height:100%;mask-image:linear-gradient(to right,black 73%,transparent 85%),linear-gradient(black 75%,transparent 92%);mask-composite:intersect}
+#presenter:has(#portrait){background:transparent;mask-image:linear-gradient(to right,black 29%,transparent 44%)}
+#scene[data-view=meeting] #display{left:32.6%;top:10%;width:64%;height:61%;display:flex;flex-direction:column;align-items:stretch;padding:2.1cqw 2.45cqw;border:.48cqw solid #191b1e;border-radius:1cqw;box-shadow:0 1.1cqw 2.6cqw #100a08aa,inset 0 0 4cqw #081325;background:radial-gradient(ellipse at top left,#183654,#081931 75%);color:#f5f7ff}
+#display .projectBoard{min-height:0;overflow:auto;scrollbar-width:thin;user-select:text;font-size:1.32cqw;line-height:1.5}
+.projectBoard p{margin:.25cqw 0 1cqw;white-space:pre-wrap;overflow-wrap:anywhere}
+.projectBoard small{color:#9ccaea;font-size:1.05cqw}
+#display .projectRow{display:grid;grid-template-columns:21% 17% 1fr;text-align:left;gap:1cqw;width:100%;height:auto;padding:.75cqw 1cqw;background:#ffffff0a;border-radius:.45cqw;margin-bottom:.32cqw;font-size:1.17cqw;color:#f5f7ff}
+.projectRow>*{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.projectRow b{color:#9ccaea}
+#display .projectRow:hover{background:#ffffff22}
+.projectRow[data-status=waiting_approval] b,#display .projectSummon{color:#ffd08c}
+.projectRow[data-status=completed] b{color:#88e5bc}
+.projectRow[data-status=failed] b{color:#ffad9d}
+#display .projectSummon{background:#ffd08c18;font-size:1.2cqw;height:auto;padding:.6cqw 1cqw}
+.slideTop small{font-size:.94cqw;letter-spacing:.15em;color:#a6c5df}
+#display .slideTop h2{margin:.2cqw 0 .6cqw;font-size:2cqw;line-height:1.38;color:#f8f6ed;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.slideTop{min-width:0;flex:none}
+.slideChart{position:relative;width:100%;flex:1;min-height:0}
+.slideChart svg{width:100%;height:100%;position:absolute;inset:0;overflow:visible;stroke:none;fill:none}
+.slideChart svg path{stroke:#7196b7;stroke-width:2.6}
+.slideChart svg path.lit{stroke:#ffd08c;stroke-width:3.5}
+#display .slideChart button{position:absolute;transform:translate(-50%,-50%);width:26%;height:31%;border:1px solid #7090ad;background:#112e4a;border-radius:.85cqw;color:white;font-weight:600;font-size:1.32cqw;line-height:1.32;flex-direction:column;gap:.24cqw;white-space:normal;overflow-wrap:anywhere;overflow:hidden;padding:.4cqw .8cqw;transition:background .2s,border-color .2s}
+#display .slideChart button:nth-of-type(n+4){background:#10373e;border-color:#5f9890}
+#display .slideChart button:hover{border-color:#fff}
+#display .slideChart button small{font-size:1cqw;color:#bfd2e6;font-weight:400}
+#display .slideChart button[aria-current=true]{background:#382f27;border:2px solid #ffcf87;color:#ffdeaa;box-shadow:0 0 1.4cqw #fbc87924}
+#display .slideChart button[aria-current=true] small{color:#ffdda9}
+#scene[data-view=meeting] #display article{margin:.75cqw 0 0;width:100%;font-size:1.54cqw;line-height:1.68;color:#e7f1ff}
+#scene[data-view=meeting] #sceneLabel{background:#191716be;top:1.6%;left:2.6%;font-size:clamp(12px,1.05vw,18px);border-color:#fff3;padding:6px 16px;border-radius:50px}
+#scene[data-view=meeting] #leaveScene{bottom:auto;top:1.6%;border-radius:40px;font-size:clamp(12px,1.05vw,18px);padding:7px 16px}
+#scene[data-view=meeting] #stopSpeech{bottom:auto;top:1.6%;left:auto;right:max(13%,142px);padding:7px 16px;font-size:clamp(12px,1.05vw,18px);border-radius:40px}
+#briefCaption{position:absolute;left:50%;transform:translateX(-50%);bottom:14.5%;width:max-content;max-width:89%;display:flex;align-items:baseline;gap:1em;padding:.52em 1.3em;background:#171513c9;border:1px solid #fff2;border-radius:14px;backdrop-filter:blur(14px);font-size:clamp(15px,1.36vw,26px);line-height:1.65;overflow-wrap:anywhere;max-height:15%;overflow:auto;user-select:text}
+#briefCaption b{white-space:nowrap;color:#ffdaa4}
+#scene #slideNav{bottom:3.2%;gap:.32em;border-radius:48px;padding:5px 9px;background:#171514ed;border-color:#fff4;font-size:clamp(13px,1.1vw,20px);white-space:nowrap}
+#scene #slideNav button,#inquiry button{font-size:inherit;height:auto;padding:.58em 1em}
+#scene #slideNav #readSlide,#inquiry button:first-of-type{background:#ffdb9f;color:#352512;font-weight:bold}
+#scene #slideNav :is(#nextSlide,#priorSlide){font:24px/1 system-ui;padding:.25em .65em}
+#scene #slideNav span{font-variant-numeric:tabular-nums;color:#dfd3c5}
+#inquiry{position:absolute;bottom:14%;left:50%;width:min(90%,640px);transform:translateX(-50%);display:grid;grid-template-columns:1fr auto auto;align-items:center;background:#151820f5;border:1px solid #fff4;border-radius:18px;padding:8px;gap:6px}
+#inquiry input{min-width:0;font:inherit;color:white;padding:8px 14px;border:none;background:#ffffff0d;border-radius:10px;user-select:text}
+#inquiry small{grid-column:1/-1;text-align:center;color:#dbcdbb;font-size:12px}
+#scene:has(#inquiry:not([hidden])) #briefCaption{bottom:calc(14% + 98px)}
+#sceneActions{flex-wrap:wrap}#desk #sceneActions button{white-space:nowrap}
+@media(max-aspect-ratio:1/1){
+ #scene[data-view=meeting] .set{width:100vw;height:100dvh;top:50%;overflow:visible}
+ #scene[data-view=meeting] #presenter{height:42%;top:0}
+ #presenter #stage{left:0}#presenter #portrait{left:50%;top:0;width:max(115%,75dvh)}
+ #presenter:has(#portrait){mask-image:none}
+ #scene[data-view=meeting] #display{top:36%;left:3%;width:94%;height:33%;padding:3vw}
+ .slideTop small{font-size:11px}#display .slideTop h2{font-size:17px}
+ #display .slideChart button{font-size:clamp(11px,2.85vw,16px)}#display .slideChart button small{font-size:10px}
+ #scene[data-view=meeting] #display article{font-size:14px}
+ #scene #slideNav{bottom:2%;gap:0;padding:4px;font-size:12px}
+ #scene #slideNav button{padding:.55em .75em}
+ #briefCaption{bottom:10%;max-height:20%;font-size:14px;padding:.55em .8em}
+ #scene[data-view=meeting] #sceneLabel{max-width:40%}
+ #scene[data-view=meeting] #stopSpeech{top:8%;right:2.4%}
+ #inquiry{bottom:10%;font-size:13px}
+}
+@media(max-height:550px) and (orientation:landscape){
+ #scene #slideNav{bottom:1%;padding:2px 6px}#briefCaption{bottom:15%;font-size:13px;line-height:1.35}
+ #scene[data-view=meeting] #display{top:12%;height:56%}
+}
+
+/* Meeting screen and presenter use the same 1672 × 941 coordinate system. */
+#scene.kuiStanding[data-view=meeting] .set{background:#33251c url(/media/presentation-room.png) center/100% 100% no-repeat}
+#scene.kuiStanding #presenter{mask-image:none;overflow:visible;inset:auto auto 4.2% 16%;width:auto;height:88%;aspect-ratio:2/3;transform:translateX(-50%)}
+.kuiStanding #presenter:before{content:"";position:absolute;bottom:-1.5%;left:4%;width:94%;height:8%;background:radial-gradient(ellipse,#261209a6,transparent 70%);filter:blur(3px)}
+#scene.kuiStanding #presenter #portrait{inset:0;width:100%;height:100%;aspect-ratio:auto;transform:none;transform-origin:50% 98%;mask-image:none;background:url(/media/kui-standing.png) center/100% 100% no-repeat;filter:drop-shadow(2px 3px 4px #30170445);transition:none}
+/* Match the eye line and mouth of the standing portrait. */
+.kuiStanding #portrait #eyes{inset:auto;left:-8.06%;top:-1.56%;width:111%;height:41.7%;transform-origin:50.55% 26.275%;transform:rotate(-13.5deg)}
+.kuiStanding #portrait #lips{inset:auto;left:.34%;top:.33%;width:96.5%;height:36.15%;transform-origin:50.85% 33.85%;transform:rotate(-10deg)}
+#scene.kuiStanding[data-view=meeting] #display{left:32.75%;top:14.3%;width:65.55%;height:49.15%;padding:1.2cqw 2.25cqw;background:transparent;border:0;box-shadow:none;border-radius:0}
+.kuiStanding #display .slideTop h2{font-size:1.85cqw}
+.kuiStanding #display .slideChart button{font-size:1.18cqw}
+#scene.kuiStanding :is(#briefCaption,#slideNav,#inquiry){left:64.5%;max-width:66%}
+#scene.kuiStanding #briefCaption{bottom:17%}
+#scene.kuiStanding #slideNav{bottom:5%}
+#scene.kuiStanding #inquiry{bottom:16%}
+#scene.kuiStanding:has(#inquiry:not([hidden])) #briefCaption{bottom:calc(16% + 100px)}
+@media(prefers-reduced-motion:no-preference){
+ #scene.kuiStanding[open] #portrait{animation:kuiBreath 4.8s ease-in-out infinite}
+ @keyframes kuiBreath{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.004) skewX(-.32deg)}}
+}
+@media(max-aspect-ratio:1/1){
+ #scene.kuiStanding[data-view=meeting] .set{background-size:auto 100%;background-position:5% center}
+ #scene.kuiStanding #presenter{height:min(43dvh,69vw);bottom:55%;left:50%}
+ #scene.kuiStanding[data-view=meeting] #display{left:3%;width:94%;top:45%;height:27%;padding:2vw 3vw;border:3px solid #1e1b1a;background:#07162c;border-radius:8px}
+ .kuiStanding #display .slideTop h2{font-size:16px}
+ .kuiStanding #display .slideChart button{font-size:clamp(10px,2.75vw,16px)}
+ .kuiStanding #display .slideTop small{display:none}
+ #scene.kuiStanding :is(#briefCaption,#slideNav,#inquiry){left:50%;max-width:95%}
+ #scene.kuiStanding #slideNav{bottom:1.5%}
+ #scene.kuiStanding #briefCaption{bottom:10%;max-height:17%}
+ #scene.kuiStanding #inquiry{bottom:10%}
+ #scene.kuiStanding:has(#inquiry:not([hidden])) #briefCaption{bottom:calc(10% + 100px)}
+}
+@media(min-aspect-ratio:1/1) and (max-height:550px){
+ #scene.kuiStanding #slideNav{bottom:2%;font-size:12px}
+ #scene.kuiStanding #briefCaption{bottom:16%;font-size:12px;max-height:17%}
+}

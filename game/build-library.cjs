@@ -1,0 +1,2 @@
+﻿const esbuild=require('esbuild')
+esbuild.buildSync({entryPoints:{lan:'lan.js',studio:'studio.js',classic:'actor.js'},loader:{'.png':'dataurl'},bundle:true,minify:true,outdir:'dist',legalComments:'inline'})

@@ -1,0 +1,7 @@
+.venv/
+node_modules/
+game/dist/
+__pycache__/
+.env
+*.log
+/docs/demo/Lalo-Office-Client-Demo.mp4

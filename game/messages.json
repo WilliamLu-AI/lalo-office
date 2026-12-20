@@ -1,0 +1,3733 @@
+﻿{
+  "未绑定": {
+    "en": "Unlinked",
+    "ja": "未連携",
+    "ko": "미연결",
+    "es": "Sin vincular",
+    "fr": "Non lié"
+  },
+  "待命": {
+    "en": "Ready",
+    "ja": "待機中",
+    "ko": "대기",
+    "es": "Disponible",
+    "fr": "Disponible"
+  },
+  "工作中": {
+    "en": "Working",
+    "ja": "作業中",
+    "ko": "작업 중",
+    "es": "En curso",
+    "fr": "En cours"
+  },
+  "待审批": {
+    "en": "Pending approval",
+    "ja": "承認待ち",
+    "ko": "승인 대기",
+    "es": "Por aprobar",
+    "fr": "À valider"
+  },
+  "有汇报": {
+    "en": "Report ready",
+    "ja": "報告あり",
+    "ko": "보고 있음",
+    "es": "Informe listo",
+    "fr": "Rapport prêt"
+  },
+  "已完成": {
+    "en": "Done",
+    "ja": "完了",
+    "ko": "완료",
+    "es": "Completado",
+    "fr": "Terminé"
+  },
+  "执行异常": {
+    "en": "Failed",
+    "ja": "実行失敗",
+    "ko": "실행 실패",
+    "es": "Error",
+    "fr": "Échec"
+  },
+  "排队中": {
+    "en": "Queued",
+    "ja": "順番待ち",
+    "ko": "대기열",
+    "es": "En cola",
+    "fr": "En attente"
+  },
+  "待核实": {
+    "en": "Unverified",
+    "ja": "未確認",
+    "ko": "미확인",
+    "es": "Sin verificar",
+    "fr": "À vérifier"
+  },
+  "未连接": {
+    "en": "Offline",
+    "ja": "未接続",
+    "ko": "연결 안 됨",
+    "es": "Sin conexión",
+    "fr": "Hors ligne"
+  },
+  "未命名对话": {
+    "en": "Untitled chat",
+    "ja": "無題の会話",
+    "ko": "제목 없는 대화",
+    "es": "Chat sin título",
+    "fr": "Discussion sans titre"
+  },
+  "项目经理": {
+    "en": "Project manager",
+    "ja": "プロジェクト管理者",
+    "ko": "프로젝트 관리자",
+    "es": "Jefe de proyecto",
+    "fr": "Chef de projet"
+  },
+  "老板，今天想听谁汇报？": {
+    "en": "Whose report would you like today?",
+    "ja": "今日は誰の報告を聞きますか？",
+    "ko": "오늘은 누구의 보고를 들으실까요?",
+    "es": "¿De quién quieres el informe de hoy?",
+    "fr": "Quel rapport voulez-vous écouter aujourd’hui ?"
+  },
+  "老板，我来了。": {
+    "en": "Here I am.",
+    "ja": "お呼びですか？",
+    "ko": "부르셨나요?",
+    "es": "Aquí estoy.",
+    "fr": "Me voici."
+  },
+  "我的团队": {
+    "en": "My team",
+    "ja": "チーム",
+    "ko": "내 팀",
+    "es": "Mi equipo",
+    "fr": "Mon équipe"
+  },
+  "管理": {
+    "en": "Manage",
+    "ja": "管理",
+    "ko": "관리",
+    "es": "Gestionar",
+    "fr": "Gérer"
+  },
+  "会议室 · 准备材料 ↗": {
+    "en": "Prepare slides ↗",
+    "ja": "会議資料を準備 ↗",
+    "ko": "회의 자료 준비 ↗",
+    "es": "Preparar reunión ↗",
+    "fr": "Préparer la réunion ↗"
+  },
+  "项目进度 · 去会议室 ↗": {
+    "en": "Project update ↗",
+    "ja": "会議室で進捗確認 ↗",
+    "ko": "회의실에서 진행 확인 ↗",
+    "es": "Ver progreso ↗",
+    "fr": "Voir l’avancement ↗"
+  },
+  "前往会议室 ↗": {
+    "en": "Join meeting ↗",
+    "ja": "会議室へ ↗",
+    "ko": "회의실로 ↗",
+    "es": "Ir a la sala ↗",
+    "fr": "Aller en salle ↗"
+  },
+  "稍后": {
+    "en": "Later",
+    "ja": "後で",
+    "ko": "나중에",
+    "es": "Luego",
+    "fr": "Plus tard"
+  },
+  "绑定工作窗口": {
+    "en": "Link work window",
+    "ja": "作業ウィンドウを連携",
+    "ko": "작업 창 연결",
+    "es": "Vincular ventana",
+    "fr": "Lier la fenêtre"
+  },
+  "关闭": {
+    "en": "Close",
+    "ja": "閉じる",
+    "ko": "닫기",
+    "es": "Cerrar",
+    "fr": "Fermer"
+  },
+  "组建你的团队": {
+    "en": "Build your team",
+    "ja": "チームを作成",
+    "ko": "팀 구성",
+    "es": "Crea tu equipo",
+    "fr": "Créez votre équipe"
+  },
+  "选择员工负责的工作对话。角色形象只影响外观。": {
+    "en": "Choose a work chat for this employee. Avatars only change appearance.",
+    "ja": "担当する作業チャットを選びます。アバターは外見のみ変わります。",
+    "ko": "직원이 담당할 대화를 선택하세요. 아바타는 외모만 바꿉니다.",
+    "es": "Elige el chat de trabajo. El avatar solo cambia el aspecto.",
+    "fr": "Choisissez une discussion de travail. L’avatar ne change que l’apparence."
+  },
+  "角色形象": {
+    "en": "Avatar",
+    "ja": "アバター",
+    "ko": "아바타",
+    "es": "Avatar",
+    "fr": "Avatar"
+  },
+  "员工名字": {
+    "en": "Employee name",
+    "ja": "メンバー名",
+    "ko": "직원 이름",
+    "es": "Nombre",
+    "fr": "Nom"
+  },
+  "例如 阿远": {
+    "en": "e.g. Alex",
+    "ja": "例 アキ",
+    "ko": "예시 민수",
+    "es": "Ej. Álex",
+    "fr": "Ex. Alex"
+  },
+  "工作对话": {
+    "en": "Work chat",
+    "ja": "作業チャット",
+    "ko": "업무 대화",
+    "es": "Chat de trabajo",
+    "fr": "Discussion"
+  },
+  "从已连接的对话中选择": {
+    "en": "Choose a linked chat",
+    "ja": "連携済みから選択",
+    "ko": "연결된 대화 선택",
+    "es": "Elegir un chat vinculado",
+    "fr": "Choisir une discussion liée"
+  },
+  "查找电脑上的其他对话": {
+    "en": "Find other chats on this PC",
+    "ja": "PC の他の会話を検索",
+    "ko": "PC에서 다른 대화 찾기",
+    "es": "Buscar otros chats en el equipo",
+    "fr": "Rechercher sur cet ordinateur"
+  },
+  "在项目文件夹中新建对话": {
+    "en": "New chat in project folder",
+    "ja": "プロジェクト内で新規作成",
+    "ko": "프로젝트 폴더에 대화 생성",
+    "es": "Nuevo chat en el proyecto",
+    "fr": "Nouvelle discussion dans le projet"
+  },
+  "用编号连接已有对话": {
+    "en": "Link a chat by ID",
+    "ja": "ID で連携",
+    "ko": "ID로 대화 연결",
+    "es": "Vincular por ID",
+    "fr": "Lier par identifiant"
+  },
+  "开发工具": {
+    "en": "Dev tool",
+    "ja": "開発ツール",
+    "ko": "개발 도구",
+    "es": "Herramienta",
+    "fr": "Outil"
+  },
+  "搜索工作对话": {
+    "en": "Search work chats",
+    "ja": "作業チャットを検索",
+    "ko": "업무 대화 검색",
+    "es": "Buscar chats",
+    "fr": "Rechercher une discussion"
+  },
+  "搜索对话名称或项目": {
+    "en": "Search by chat or project",
+    "ja": "会話名・プロジェクトで検索",
+    "ko": "대화명 또는 프로젝트 검색",
+    "es": "Buscar chat o proyecto",
+    "fr": "Discussion ou projet"
+  },
+  "选择工作对话": {
+    "en": "Choose a work chat",
+    "ja": "作業チャットを選択",
+    "ko": "업무 대화 선택",
+    "es": "Elegir chat",
+    "fr": "Choisir une discussion"
+  },
+  "区分同名对话": {
+    "en": "Chats with the same name",
+    "ja": "同名の会話を区別",
+    "ko": "같은 이름의 대화 구분",
+    "es": "Distinguir chats homónimos",
+    "fr": "Distinguer les homonymes"
+  },
+  "项目文件夹": {
+    "en": "Project folder",
+    "ja": "プロジェクトフォルダー",
+    "ko": "프로젝트 폴더",
+    "es": "Carpeta del proyecto",
+    "fr": "Dossier du projet"
+  },
+  "输入项目文件夹的完整位置": {
+    "en": "Full project folder path",
+    "ja": "フォルダーのフルパス",
+    "ko": "프로젝트 폴더 전체 경로",
+    "es": "Ruta completa del proyecto",
+    "fr": "Chemin complet du projet"
+  },
+  "选择项目文件夹": {
+    "en": "Choose folder",
+    "ja": "フォルダーを選択",
+    "ko": "폴더 선택",
+    "es": "Elegir carpeta",
+    "fr": "Choisir un dossier"
+  },
+  "已有对话的编号": {
+    "en": "Existing chat ID",
+    "ja": "既存の会話 ID",
+    "ko": "기존 대화 ID",
+    "es": "ID del chat",
+    "fr": "ID de discussion"
+  },
+  "职责": {
+    "en": "Role",
+    "ja": "担当",
+    "ko": "역할",
+    "es": "Función",
+    "fr": "Rôle"
+  },
+  "通用开发": {
+    "en": "General development",
+    "ja": "一般開発",
+    "ko": "일반 개발",
+    "es": "Desarrollo general",
+    "fr": "Développement général"
+  },
+  "权限": {
+    "en": "Permissions",
+    "ja": "権限",
+    "ko": "권한",
+    "es": "Permisos",
+    "fr": "Autorisations"
+  },
+  "标准审批": {
+    "en": "Standard approval",
+    "ja": "標準承認",
+    "ko": "표준 승인",
+    "es": "Aprobación normal",
+    "fr": "Validation standard"
+  },
+  "只读审查": {
+    "en": "Read-only review",
+    "ja": "読み取り専用",
+    "ko": "읽기 전용 검토",
+    "es": "Solo lectura",
+    "fr": "Lecture seule"
+  },
+  "自主放行": {
+    "en": "Bypass approvals",
+    "ja": "承認をスキップ",
+    "ko": "승인 생략",
+    "es": "Omitir aprobación",
+    "fr": "Sans validation"
+  },
+  "更多工作设置": {
+    "en": "More settings",
+    "ja": "その他の設定",
+    "ko": "추가 설정",
+    "es": "Más ajustes",
+    "fr": "Autres réglages"
+  },
+  "指定 Codex 模型": {
+    "en": "Codex model",
+    "ja": "Codex モデル指定",
+    "ko": "Codex 모델 지정",
+    "es": "Modelo de Codex",
+    "fr": "Modèle Codex"
+  },
+  "使用指挥台默认模型": {
+    "en": "Use console default",
+    "ja": "管理画面の既定モデル",
+    "ko": "콘솔 기본 모델 사용",
+    "es": "Predeterminado de la consola",
+    "fr": "Par défaut de la console"
+  },
+  "在独立的项目副本中工作": {
+    "en": "Work in a separate project copy",
+    "ja": "独立したコピーで作業",
+    "ko": "별도 프로젝트 사본에서 작업",
+    "es": "Trabajar en una copia aparte",
+    "fr": "Travailler sur une copie distincte"
+  },
+  "解除绑定": {
+    "en": "Unlink",
+    "ja": "連携解除",
+    "ko": "연결 해제",
+    "es": "Desvincular",
+    "fr": "Dissocier"
+  },
+  "保存": {
+    "en": "Save",
+    "ja": "保存",
+    "ko": "저장",
+    "es": "Guardar",
+    "fr": "Enregistrer"
+  },
+  "添加员工": {
+    "en": "Add employee",
+    "ja": "メンバーを追加",
+    "ko": "직원 추가",
+    "es": "Añadir miembro",
+    "fr": "Ajouter un membre"
+  },
+  "编辑员工": {
+    "en": "Edit employee",
+    "ja": "メンバーを編集",
+    "ko": "직원 편집",
+    "es": "Editar miembro",
+    "fr": "Modifier le membre"
+  },
+  "全部工具": {
+    "en": "All tools",
+    "ja": "全ツール",
+    "ko": "모든 도구",
+    "es": "Todas",
+    "fr": "Tous"
+  },
+  "自动执行": {
+    "en": "Auto-run",
+    "ja": "自動実行",
+    "ko": "자동 실행",
+    "es": "Automático",
+    "fr": "Automatique"
+  },
+  "填写要继续使用的对话编号": {
+    "en": "Enter the chat ID to resume",
+    "ja": "再開する会話の ID",
+    "ko": "계속할 대화 ID 입력",
+    "es": "ID del chat que quieres retomar",
+    "fr": "ID de la discussion à reprendre"
+  },
+  "任务送达后，需要在原对话里领取。": {
+    "en": "Pick up delivered tasks in the original chat.",
+    "ja": "届いたタスクは元の会話で受け取ってください。",
+    "ko": "전달된 작업은 원래 대화에서 수령하세요.",
+    "es": "Recoge la tarea en el chat original.",
+    "fr": "Récupérez la tâche dans la discussion d’origine."
+  },
+  "时间未知": {
+    "en": "Unknown time",
+    "ja": "時刻不明",
+    "ko": "시간 미상",
+    "es": "Hora desconocida",
+    "fr": "Heure inconnue"
+  },
+  "正在读取窗口…": {
+    "en": "Loading chats…",
+    "ja": "読み込み中…",
+    "ko": "불러오는 중…",
+    "es": "Cargando chats…",
+    "fr": "Chargement…"
+  },
+  "最近更新优先": {
+    "en": "Recently updated first",
+    "ja": "更新順",
+    "ko": "최근 업데이트순",
+    "es": "Recientes primero",
+    "fr": "Plus récents d’abord"
+  },
+  "个会话": {
+    "en": "chats",
+    "ja": "件",
+    "ko": "개 대화",
+    "es": "chats",
+    "fr": "discussions"
+  },
+  "没有找到匹配的对话": {
+    "en": "No matching chats",
+    "ja": "該当する会話なし",
+    "ko": "일치하는 대화 없음",
+    "es": "Sin coincidencias",
+    "fr": "Aucun résultat"
+  },
+  "没有可选的对话，请更换来源或筛选条件": {
+    "en": "No chats. Try another source or filter.",
+    "ja": "会話がありません。検索元や条件を変更してください。",
+    "ko": "대화가 없습니다. 출처나 필터를 바꾸세요.",
+    "es": "Sin chats. Cambia el origen o el filtro.",
+    "fr": "Aucune discussion. Modifiez la source ou le filtre."
+  },
+  "读取失败": {
+    "en": "Could not load",
+    "ja": "読み込み失敗",
+    "ko": "불러오기 실패",
+    "es": "Error de carga",
+    "fr": "Échec du chargement"
+  },
+  "正在搜索…": {
+    "en": "Searching…",
+    "ja": "検索中…",
+    "ko": "검색 중…",
+    "es": "Buscando…",
+    "fr": "Recherche…"
+  },
+  "请使用一个未占用的员工名字。": {
+    "en": "Choose an unused name.",
+    "ja": "未使用の名前を選んでください。",
+    "ko": "사용하지 않은 이름을 선택하세요.",
+    "es": "Elige un nombre disponible.",
+    "fr": "Choisissez un nom disponible."
+  },
+  "自主放行将跳过常规审批，确定应用到该工作窗口？": {
+    "en": "Skip normal approvals for this window?",
+    "ja": "このウィンドウで通常の承認を省略しますか？",
+    "ko": "이 창에서 일반 승인을 건너뛸까요?",
+    "es": "¿Omitir las aprobaciones normales en esta ventana?",
+    "fr": "Ignorer les validations habituelles pour cette fenêtre ?"
+  },
+  "同时修改指挥台中该会话的权限？": {
+    "en": "Also change this chat’s console permissions?",
+    "ja": "管理画面の会話権限も変更しますか？",
+    "ko": "콘솔의 대화 권한도 바꿀까요?",
+    "es": "¿Cambiar también los permisos del chat en la consola?",
+    "fr": "Modifier aussi les droits de cette discussion dans la console ?"
+  },
+  "保存结果与所选窗口不一致，请重试。": {
+    "en": "Saved window differs from selection. Try again.",
+    "ja": "選択と保存結果が異なります。再試行してください。",
+    "ko": "선택한 창과 다르게 저장되었습니다. 다시 시도하세요.",
+    "es": "La ventana guardada no coincide. Reinténtalo.",
+    "fr": "La fenêtre enregistrée diffère du choix. Réessayez."
+  },
+  "状态待确认": {
+    "en": "Status unknown",
+    "ja": "状態未確認",
+    "ko": "상태 미확인",
+    "es": "Estado por verificar",
+    "fr": "État à vérifier"
+  },
+  "重新绑定": {
+    "en": "Relink",
+    "ja": "再連携",
+    "ko": "다시 연결",
+    "es": "Volver a vincular",
+    "fr": "Relier"
+  },
+  "工作台": {
+    "en": "Desk",
+    "ja": "作業台",
+    "ko": "작업대",
+    "es": "Panel",
+    "fr": "Bureau"
+  },
+  "正在连接": {
+    "en": "Connecting",
+    "ja": "接続中",
+    "ko": "연결 중",
+    "es": "Conectando",
+    "fr": "Connexion"
+  },
+  "收起工作台": {
+    "en": "Hide desk",
+    "ja": "作業台を閉じる",
+    "ko": "작업대 접기",
+    "es": "Ocultar panel",
+    "fr": "Masquer le bureau"
+  },
+  "听复盘": {
+    "en": "Recap",
+    "ja": "振り返り",
+    "ko": "요약 듣기",
+    "es": "Resumen",
+    "fr": "Bilan"
+  },
+  "全部进展": {
+    "en": "All updates",
+    "ja": "全進捗",
+    "ko": "전체 진행",
+    "es": "Progreso",
+    "fr": "Progrès"
+  },
+  "停播": {
+    "en": "Stop",
+    "ja": "停止",
+    "ko": "정지",
+    "es": "Parar",
+    "fr": "Arrêter"
+  },
+  "交给谁处理": {
+    "en": "Assign to",
+    "ja": "担当者",
+    "ko": "담당자",
+    "es": "Asignar a",
+    "fr": "Confier à"
+  },
+  "接入": {
+    "en": "Link",
+    "ja": "接続",
+    "ko": "연결",
+    "es": "Vincular",
+    "fr": "Lier"
+  },
+  "接入方式": {
+    "en": "Connection type",
+    "ja": "接続方式",
+    "ko": "연결 방식",
+    "es": "Conexión",
+    "fr": "Connexion"
+  },
+  "新会话": {
+    "en": "New chat",
+    "ja": "新規会話",
+    "ko": "새 대화",
+    "es": "Nuevo chat",
+    "fr": "Nouvelle discussion"
+  },
+  "已接 MCP 的会话": {
+    "en": "MCP chat",
+    "ja": "MCP 連携済み",
+    "ko": "MCP 연결 대화",
+    "es": "Chat con MCP",
+    "fr": "Discussion MCP"
+  },
+  "项目目录绝对路径": {
+    "en": "Absolute project path",
+    "ja": "プロジェクトの絶対パス",
+    "ko": "프로젝트 절대 경로",
+    "es": "Ruta absoluta del proyecto",
+    "fr": "Chemin absolu du projet"
+  },
+  "会话 ID": {
+    "en": "Chat ID",
+    "ja": "会話 ID",
+    "ko": "대화 ID",
+    "es": "ID del chat",
+    "fr": "ID de discussion"
+  },
+  "标准权限，直接在所填目录工作。": {
+    "en": "Standard permissions in this folder.",
+    "ja": "指定先で標準権限を使用します。",
+    "ko": "해당 폴더에서 표준 권한으로 작업합니다.",
+    "es": "Permisos normales en esta carpeta.",
+    "fr": "Droits standard dans ce dossier."
+  },
+  "确认接入": {
+    "en": "Confirm link",
+    "ja": "接続を確定",
+    "ko": "연결 확인",
+    "es": "Vincular",
+    "fr": "Confirmer"
+  },
+  "使用 Codex 默认模型": {
+    "en": "Use Codex default",
+    "ja": "Codex の既定モデル",
+    "ko": "Codex 기본 모델 사용",
+    "es": "Predeterminado de Codex",
+    "fr": "Modèle par défaut de Codex"
+  },
+  "Codex 模型": {
+    "en": "Codex model",
+    "ja": "Codex モデル",
+    "ko": "Codex 모델",
+    "es": "Modelo de Codex",
+    "fr": "Modèle Codex"
+  },
+  "输入任务，或在对话中请我起草…": {
+    "en": "Enter a task or ask me to draft one…",
+    "ja": "入力するか会話で下書きを依頼…",
+    "ko": "작업 입력 또는 대화로 초안 요청…",
+    "es": "Escribe una tarea o pide un borrador…",
+    "fr": "Saisissez une tâche ou demandez un brouillon…"
+  },
+  "任务指令": {
+    "en": "Instructions",
+    "ja": "タスク指示",
+    "ko": "작업 지시",
+    "es": "Instrucciones",
+    "fr": "Consignes"
+  },
+  "停止任务": {
+    "en": "Stop task",
+    "ja": "タスク停止",
+    "ko": "작업 중지",
+    "es": "Detener",
+    "fr": "Arrêter"
+  },
+  "确认派发": {
+    "en": "Confirm dispatch",
+    "ja": "派遣を確定",
+    "ko": "배정 확정",
+    "es": "Confirmar envío",
+    "fr": "Confirmer l’envoi"
+  },
+  "操作失败，请检查参数或后端。": {
+    "en": "Check the inputs and server.",
+    "ja": "入力とサーバーを確認してください。",
+    "ko": "입력과 서버를 확인하세요.",
+    "es": "Revisa los datos y el servidor.",
+    "fr": "Vérifiez les données et le serveur."
+  },
+  "项目：": {
+    "en": "Project: ",
+    "ja": "プロジェクト：",
+    "ko": "프로젝트: ",
+    "es": "Proyecto: ",
+    "fr": "Projet : "
+  },
+  "请在原对话领取任务": {
+    "en": "Pick up in the original chat",
+    "ja": "元の会話で受け取ってください",
+    "ko": "원래 대화에서 수령하세요",
+    "es": "Recoger en el chat original",
+    "fr": "À récupérer dans la discussion d’origine"
+  },
+  "选择负责这项工作的员工。": {
+    "en": "Choose an employee for this task.",
+    "ja": "担当者を選択してください。",
+    "ko": "담당 직원을 선택하세요.",
+    "es": "Elige a un responsable.",
+    "fr": "Choisissez un responsable."
+  },
+  "已连接": {
+    "en": "Connected",
+    "ja": "接続済み",
+    "ko": "연결됨",
+    "es": "Conectado",
+    "fr": "Connecté"
+  },
+  "选择员工": {
+    "en": "Select employee",
+    "ja": "担当者を選択",
+    "ko": "직원 선택",
+    "es": "Elegir miembro",
+    "fr": "Choisir un membre"
+  },
+  "后端离线": {
+    "en": "Server offline",
+    "ja": "サーバー切断",
+    "ko": "서버 오프라인",
+    "es": "Sin servidor",
+    "fr": "Serveur hors ligne"
+  },
+  "正在提交…": {
+    "en": "Submitting…",
+    "ja": "送信中…",
+    "ko": "제출 중…",
+    "es": "Enviando…",
+    "fr": "Envoi…"
+  },
+  "已在 Codex 原窗口排队，等待执行。": {
+    "en": "Queued in the original Codex window.",
+    "ja": "元の Codex ウィンドウで実行待ちです。",
+    "ko": "기존 Codex 창에서 대기 중입니다.",
+    "es": "En cola en la ventana original de Codex.",
+    "fr": "En attente dans la fenêtre Codex d’origine."
+  },
+  "已送达，请在原对话领取": {
+    "en": "Delivered. Pick up in the original chat.",
+    "ja": "配信済み。元の会話で受け取ってください",
+    "ko": "전달됨. 원래 대화에서 수령하세요",
+    "es": "Entregada. Recógela en el chat original",
+    "fr": "Livrée. À récupérer dans la discussion d’origine"
+  },
+  "后端已接收，请查看执行状态和汇报。": {
+    "en": "Received. Check status and reports.",
+    "ja": "受信済み。実行状況と報告を確認してください。",
+    "ko": "접수됨. 상태와 보고를 확인하세요.",
+    "es": "Recibida. Revisa el estado y los informes.",
+    "fr": "Reçue. Consultez l’état et les rapports."
+  },
+  "停止 {0} 的当前任务？": {
+    "en": "Stop the current task for {0}?",
+    "ja": "{0} のタスクを停止しますか？",
+    "ko": "{0}의 작업을 중지할까요?",
+    "es": "¿Detener la tarea de {0}?",
+    "fr": "Arrêter la tâche de {0} ?"
+  },
+  "异常": {
+    "en": "Error",
+    "ja": "異常",
+    "ko": "오류",
+    "es": "Error",
+    "fr": "Erreur"
+  },
+  "汇报": {
+    "en": "Report",
+    "ja": "報告",
+    "ko": "보고",
+    "es": "Informe",
+    "fr": "Rapport"
+  },
+  "进行中": {
+    "en": "Running",
+    "ja": "進行中",
+    "ko": "진행 중",
+    "es": "En curso",
+    "fr": "En cours"
+  },
+  "用新草稿替换当前任务？": {
+    "en": "Replace the task with a new draft?",
+    "ja": "タスクを新しい下書きに置き換えますか？",
+    "ko": "새 초안으로 교체할까요?",
+    "es": "¿Sustituir la tarea por el borrador?",
+    "fr": "Remplacer la tâche par le brouillon ?"
+  },
+  "开始对话": {
+    "en": "Talk",
+    "ja": "会話開始",
+    "ko": "대화 시작",
+    "es": "Hablar",
+    "fr": "Parler"
+  },
+  "打字": {
+    "en": "Type",
+    "ja": "入力",
+    "ko": "입력",
+    "es": "Escribir",
+    "fr": "Écrire"
+  },
+  "和 Codex 说点什么…": {
+    "en": "Talk to Codex…",
+    "ja": "Codex に話す…",
+    "ko": "Codex에게 말하기…",
+    "es": "Habla con Codex…",
+    "fr": "Parlez à Codex…"
+  },
+  "发给数字员工": {
+    "en": "Message employee",
+    "ja": "メンバーに送信",
+    "ko": "직원에게 보내기",
+    "es": "Mensaje al empleado",
+    "fr": "Message au membre"
+  },
+  "发送": {
+    "en": "Send",
+    "ja": "送信",
+    "ko": "보내기",
+    "es": "Enviar",
+    "fr": "Envoyer"
+  },
+  "开启后语音或文字将发送至阿里云百炼 · 可能产生费用": {
+    "en": "Voice or text goes to Alibaba Cloud Model Studio. Fees may apply.",
+    "ja": "音声やテキストは Alibaba Cloud Model Studio に送信されます。料金が発生する場合があります。",
+    "ko": "음성 또는 텍스트가 Alibaba Cloud Model Studio로 전송되며 요금이 발생할 수 있습니다.",
+    "es": "Voz o texto se envían a Alibaba Cloud Model Studio. Puede haber cargos.",
+    "fr": "Voix ou texte transmis à Alibaba Cloud Model Studio. Frais possibles."
+  },
+  "和{0}说点什么…": {
+    "en": "Talk to {0}…",
+    "ja": "{0} に話す…",
+    "ko": "{0}에게 말하기…",
+    "es": "Habla con {0}…",
+    "fr": "Parlez à {0}…"
+  },
+  "对话已结束，随时可以再聊。": {
+    "en": "Chat ended. Come back anytime.",
+    "ja": "会話が終了しました。またいつでもどうぞ。",
+    "ko": "대화가 끝났습니다. 언제든 다시 오세요.",
+    "es": "Chat finalizado. Vuelve cuando quieras.",
+    "fr": "Discussion terminée. À bientôt !"
+  },
+  "待命中": {
+    "en": "Ready",
+    "ja": "待機中",
+    "ko": "대기 중",
+    "es": "Disponible",
+    "fr": "Disponible"
+  },
+  "倾听中": {
+    "en": "Listening",
+    "ja": "聞き取り中",
+    "ko": "듣는 중",
+    "es": "Escuchando",
+    "fr": "À l’écoute"
+  },
+  "等待输入": {
+    "en": "Awaiting input",
+    "ja": "入力待ち",
+    "ko": "입력 대기",
+    "es": "Esperando",
+    "fr": "En attente"
+  },
+  "说话中": {
+    "en": "Speaking",
+    "ja": "発話中",
+    "ko": "말하는 중",
+    "es": "Hablando",
+    "fr": "En parole"
+  },
+  "你": {
+    "en": "You",
+    "ja": "あなた",
+    "ko": "나",
+    "es": "Tú",
+    "fr": "Vous"
+  },
+  "思考中": {
+    "en": "Thinking",
+    "ja": "思考中",
+    "ko": "생각 중",
+    "es": "Pensando",
+    "fr": "Réflexion"
+  },
+  "我在听，直接说就好。": {
+    "en": "I’m listening. Go ahead.",
+    "ja": "聞いています。どうぞ。",
+    "ko": "듣고 있어요. 말씀하세요.",
+    "es": "Te escucho, adelante.",
+    "fr": "Je vous écoute."
+  },
+  "打字发给我，我会用语音回答。": {
+    "en": "Type a message and I’ll reply aloud.",
+    "ja": "入力すると音声で答えます。",
+    "ko": "입력하면 음성으로 답할게요.",
+    "es": "Escribe y responderé por voz.",
+    "fr": "Écrivez-moi, je répondrai à voix haute."
+  },
+  "正在听…": {
+    "en": "Listening…",
+    "ja": "聞いています…",
+    "ko": "듣는 중…",
+    "es": "Escuchando…",
+    "fr": "À l’écoute…"
+  },
+  "我在听，你可以继续说。": {
+    "en": "I’m listening. Please continue.",
+    "ja": "どうぞ続けてください。",
+    "ko": "계속 말씀하세요.",
+    "es": "Sigue, te escucho.",
+    "fr": "Continuez, je vous écoute."
+  },
+  "结束对话": {
+    "en": "End chat",
+    "ja": "会話終了",
+    "ko": "대화 종료",
+    "es": "Terminar",
+    "fr": "Terminer"
+  },
+  "连接中": {
+    "en": "Connecting",
+    "ja": "接続中",
+    "ko": "연결 중",
+    "es": "Conectando",
+    "fr": "Connexion"
+  },
+  "请允许麦克风访问，准备好后就能说话。": {
+    "en": "Allow microphone access, then speak when ready.",
+    "ja": "マイクを許可して話してください。",
+    "ko": "마이크를 허용한 뒤 말씀하세요.",
+    "es": "Permite el micrófono y empieza a hablar.",
+    "fr": "Autorisez le micro, puis parlez."
+  },
+  "正在连接…": {
+    "en": "Connecting…",
+    "ja": "接続中…",
+    "ko": "연결 중…",
+    "es": "Conectando…",
+    "fr": "Connexion…"
+  },
+  "网络积压，请重新连接。": {
+    "en": "Network congested. Reconnect.",
+    "ja": "ネットワーク混雑。再接続してください。",
+    "ko": "네트워크 혼잡. 다시 연결하세요.",
+    "es": "Red saturada. Vuelve a conectar.",
+    "fr": "Réseau saturé. Reconnectez-vous."
+  },
+  "麦克风已断开。": {
+    "en": "Microphone disconnected.",
+    "ja": "マイクが切断されました。",
+    "ko": "마이크 연결이 끊겼습니다.",
+    "es": "Micrófono desconectado.",
+    "fr": "Micro déconnecté."
+  },
+  "麦克风已开启 · 可以随时插话 · 点击结束对话关闭麦克风": {
+    "en": "Mic on · Interrupt anytime · End chat to mute",
+    "ja": "マイク有効 · 割り込み可能 · 会話終了でオフ",
+    "ko": "마이크 켜짐 · 언제든 말하기 · 대화 종료 시 꺼짐",
+    "es": "Micro activo · Interrumpe cuando quieras · Termina para apagarlo",
+    "fr": "Micro actif · Intervenez à tout moment · Terminez pour le couper"
+  },
+  "文字对话中 · 麦克风已关闭": {
+    "en": "Text chat · Mic off",
+    "ja": "文字チャット · マイクオフ",
+    "ko": "문자 대화 · 마이크 꺼짐",
+    "es": "Chat de texto · Micro apagado",
+    "fr": "Discussion écrite · Micro coupé"
+  },
+  "正在连接百炼…": {
+    "en": "Connecting to Model Studio…",
+    "ja": "Model Studio に接続中…",
+    "ko": "Model Studio 연결 중…",
+    "es": "Conectando a Model Studio…",
+    "fr": "Connexion à Model Studio…"
+  },
+  "连接超时，请重新开始。": {
+    "en": "Connection timed out. Retry.",
+    "ja": "タイムアウト。再試行してください。",
+    "ko": "연결 시간 초과. 다시 시도하세요.",
+    "es": "Tiempo agotado. Reinténtalo.",
+    "fr": "Délai dépassé. Réessayez."
+  },
+  "连接已结束，请重新开始对话。": {
+    "en": "Disconnected. Start a new chat.",
+    "ja": "切断されました。会話を再開してください。",
+    "ko": "연결 종료. 대화를 다시 시작하세요.",
+    "es": "Sin conexión. Reinicia el chat.",
+    "fr": "Déconnexion. Relancez la discussion."
+  },
+  "无法打开麦克风，请检查权限，或点“打字”聊天。": {
+    "en": "Check mic access or choose Type.",
+    "ja": "マイク権限を確認するか「入力」を選んでください。",
+    "ko": "마이크 권한을 확인하거나 입력을 누르세요.",
+    "es": "Revisa el micrófono o pulsa Escribir.",
+    "fr": "Vérifiez le micro ou cliquez sur Écrire."
+  },
+  "连接失败，请重试。": {
+    "en": "Connection failed. Retry.",
+    "ja": "接続失敗。再試行してください。",
+    "ko": "연결 실패. 다시 시도하세요.",
+    "es": "Error de conexión. Reinténtalo.",
+    "fr": "Échec de connexion. Réessayez."
+  },
+  "你接着说。": {
+    "en": "Go on.",
+    "ja": "続きをどうぞ。",
+    "ko": "계속하세요.",
+    "es": "Continúa.",
+    "fr": "Continuez."
+  },
+  "我的方案选择是：": {
+    "en": "My choice: ",
+    "ja": "私の選択：",
+    "ko": "내 선택: ",
+    "es": "Mi elección: ",
+    "fr": "Mon choix : "
+  },
+  "老板，今天想聊点什么？": {
+    "en": "What shall we talk about today?",
+    "ja": "今日は何を話しましょうか？",
+    "ko": "오늘은 어떤 이야기를 할까요?",
+    "es": "¿De qué hablamos hoy?",
+    "fr": "De quoi parlons-nous aujourd’hui ?"
+  },
+  "对话记录": {
+    "en": "History",
+    "ja": "会話履歴",
+    "ko": "대화 기록",
+    "es": "Historial",
+    "fr": "Historique"
+  },
+  "只保存在本机，保留最近 2,000 条文字事件，不保存录音。清空记录不会停止任务。": {
+    "en": "Only the last 2,000 text events are stored locally. No audio. Clearing history won’t stop tasks.",
+    "ja": "直近2,000件のテキストのみ端末に保存します。録音は保存せず、履歴を消してもタスクは続きます。",
+    "ko": "최근 문자 이벤트 2,000개만 기기에 저장합니다. 녹음은 저장하지 않으며 기록을 지워도 작업은 계속됩니다.",
+    "es": "Solo se guardan en el equipo los últimos 2000 eventos de texto, sin audio. Borrarlos no detiene tareas.",
+    "fr": "Seuls les 2 000 derniers événements texte sont conservés localement, sans audio. Les effacer n’arrête pas les tâches."
+  },
+  "记录对话与操作": {
+    "en": "Log chats and actions",
+    "ja": "会話と操作を記録",
+    "ko": "대화 및 동작 기록",
+    "es": "Registrar chats y acciones",
+    "fr": "Enregistrer échanges et actions"
+  },
+  "搜索记录": {
+    "en": "Search history",
+    "ja": "履歴を検索",
+    "ko": "기록 검색",
+    "es": "Buscar historial",
+    "fr": "Rechercher"
+  },
+  "搜索员工或对话内容": {
+    "en": "Search names or messages",
+    "ja": "名前や会話を検索",
+    "ko": "직원 또는 대화 검색",
+    "es": "Buscar nombres o mensajes",
+    "fr": "Nom ou message"
+  },
+  "显示诊断信息": {
+    "en": "Diagnostics",
+    "ja": "診断情報",
+    "ko": "진단 정보",
+    "es": "Diagnóstico",
+    "fr": "Diagnostic"
+  },
+  "更早": {
+    "en": "Older",
+    "ja": "以前",
+    "ko": "이전",
+    "es": "Anteriores",
+    "fr": "Avant"
+  },
+  "清空": {
+    "en": "Clear",
+    "ja": "消去",
+    "ko": "지우기",
+    "es": "Borrar",
+    "fr": "Effacer"
+  },
+  "条 · 最新在前": {
+    "en": "events · newest first",
+    "ja": "件 · 新着順",
+    "ko": "건 · 최신순",
+    "es": "eventos · recientes primero",
+    "fr": "événements · récents en premier"
+  },
+  "没有找到匹配的记录": {
+    "en": "No matches",
+    "ja": "該当なし",
+    "ko": "일치 항목 없음",
+    "es": "Sin resultados",
+    "fr": "Aucun résultat"
+  },
+  "当前没有对话记录": {
+    "en": "No history yet",
+    "ja": "履歴なし",
+    "ko": "기록 없음",
+    "es": "Sin historial",
+    "fr": "Historique vide"
+  },
+  "清空本机游戏端全部调试记录？": {
+    "en": "Clear all local game debug logs?",
+    "ja": "ゲームのローカル診断履歴をすべて消去しますか？",
+    "ko": "로컬 게임 디버그 기록을 모두 지울까요?",
+    "es": "¿Borrar todos los registros de depuración locales del juego?",
+    "fr": "Effacer tous les journaux de débogage locaux du jeu ?"
+  },
+  "正在读取记录…": {
+    "en": "Loading history…",
+    "ja": "履歴を読み込み中…",
+    "ko": "기록 불러오는 중…",
+    "es": "Cargando historial…",
+    "fr": "Chargement…"
+  },
+  "记录写入失败": {
+    "en": "Log write failed",
+    "ja": "履歴保存失敗",
+    "ko": "기록 실패",
+    "es": "Error al guardar",
+    "fr": "Échec de l’écriture"
+  },
+  "摸摸鱼": {
+    "en": "Take a break",
+    "ja": "息抜き",
+    "ko": "잠깐 휴식",
+    "es": "Descanso",
+    "fr": "Pause"
+  },
+  "老板的电脑": {
+    "en": "Boss’s PC",
+    "ja": "社長のPC",
+    "ko": "사장님 PC",
+    "es": "PC del jefe",
+    "fr": "PC du patron"
+  },
+  "五子棋": {
+    "en": "Gomoku",
+    "ja": "五目並べ",
+    "ko": "오목",
+    "es": "Gomoku",
+    "fr": "Gomoku"
+  },
+  "重新开局": {
+    "en": "New game",
+    "ja": "もう一局",
+    "ko": "새 게임",
+    "es": "Reiniciar",
+    "fr": "Rejouer"
+  },
+  "收起电脑": {
+    "en": "Close PC",
+    "ja": "PCを閉じる",
+    "ko": "PC 닫기",
+    "es": "Cerrar PC",
+    "fr": "Fermer le PC"
+  },
+  "十五路棋盘": {
+    "en": "15×15 board",
+    "ja": "15路盤",
+    "ko": "15줄 바둑판",
+    "es": "Tablero de 15×15",
+    "fr": "Plateau 15×15"
+  },
+  "黑棋": {
+    "en": "Black",
+    "ja": "黒",
+    "ko": "흑",
+    "es": "Negras",
+    "fr": "Noir"
+  },
+  "白棋": {
+    "en": "White",
+    "ja": "白",
+    "ko": "백",
+    "es": "Blancas",
+    "fr": "Blanc"
+  },
+  "五子连珠，你赢了！": {
+    "en": "Five in a row! You win!",
+    "ja": "五目達成！あなたの勝ち！",
+    "ko": "오목 완성! 승리했습니다!",
+    "es": "¡Cinco en línea! ¡Ganaste!",
+    "fr": "Cinq alignés ! Vous gagnez !"
+  },
+  "电脑五子连珠，白棋胜": {
+    "en": "Five in a row. White wins.",
+    "ja": "白の五目でコンピューターの勝ち",
+    "ko": "컴퓨터 오목 완성. 백 승리",
+    "es": "Cinco en línea. Ganan las blancas.",
+    "fr": "Cinq alignés. Les blancs gagnent."
+  },
+  "棋盘已满，和棋": {
+    "en": "Board full. Draw.",
+    "ja": "満盤で引き分け",
+    "ko": "판이 가득 찼습니다. 무승부",
+    "es": "Tablero lleno. Empate.",
+    "fr": "Plateau plein. Match nul."
+  },
+  "你执黑 · 轮到你落子": {
+    "en": "You’re Black · Your turn",
+    "ja": "あなたは黒 · あなたの番",
+    "ko": "흑돌 · 내 차례",
+    "es": "Negras · Tu turno",
+    "fr": "Noirs · À vous"
+  },
+  "员工汇报": {
+    "en": "Staff report",
+    "ja": "メンバー報告",
+    "ko": "직원 보고",
+    "es": "Informe del equipo",
+    "fr": "Rapport d’équipe"
+  },
+  "返回办公室": {
+    "en": "Back to office",
+    "ja": "オフィスに戻る",
+    "ko": "사무실로 돌아가기",
+    "es": "Volver a la oficina",
+    "fr": "Retour au bureau"
+  },
+  "看流程图 ↗": {
+    "en": "Flowchart ↗",
+    "ja": "フロー図 ↗",
+    "ko": "순서도 ↗",
+    "es": "Ver flujo ↗",
+    "fr": "Voir le schéma ↗"
+  },
+  "上一页": {
+    "en": "Previous page",
+    "ja": "前のページ",
+    "ko": "이전 페이지",
+    "es": "Página anterior",
+    "fr": "Page précédente"
+  },
+  "下一页": {
+    "en": "Next page",
+    "ja": "次のページ",
+    "ko": "다음 페이지",
+    "es": "Página siguiente",
+    "fr": "Page suivante"
+  },
+  "请求超时后，怎么处理？": {
+    "en": "What if a request times out?",
+    "ja": "タイムアウト時の対応は？",
+    "ko": "요청 시간 초과 시 처리 방법은?",
+    "es": "¿Qué hacer si se agota el tiempo?",
+    "fr": "Que faire en cas de délai dépassé ?"
+  },
+  "客户端": {
+    "en": "Client",
+    "ja": "クライアント",
+    "ko": "클라이언트",
+    "es": "Cliente",
+    "fr": "Client"
+  },
+  "网关": {
+    "en": "Gateway",
+    "ja": "ゲートウェイ",
+    "ko": "게이트웨이",
+    "es": "Puerta de enlace",
+    "fr": "Passerelle"
+  },
+  "服务": {
+    "en": "Service",
+    "ja": "サービス",
+    "ko": "서비스",
+    "es": "Servicio",
+    "fr": "Service"
+  },
+  "自动重试": {
+    "en": "Auto-retry",
+    "ja": "自動再試行",
+    "ko": "자동 재시도",
+    "es": "Reintentar",
+    "fr": "Réessayer"
+  },
+  "直接报错": {
+    "en": "Return error",
+    "ja": "エラーを返す",
+    "ko": "오류 반환",
+    "es": "Devolver error",
+    "fr": "Renvoyer une erreur"
+  },
+  "示例已暂缓，可从「决策示例」重新打开。": {
+    "en": "Demo paused. Reopen it from Sample decision.",
+    "ja": "「判断例」から再開できます。",
+    "ko": "결정 예시에서 다시 열 수 있습니다.",
+    "es": "Ejemplo en pausa. Ábrelo desde Decisión de ejemplo.",
+    "fr": "Démo en pause. Rouvrez-la dans Exemple de décision."
+  },
+  "示例选择": {
+    "en": "Demo choice",
+    "ja": "選択例",
+    "ko": "예시 선택",
+    "es": "Opción de ejemplo",
+    "fr": "Choix de démonstration"
+  },
+  "，未提交真实任务。": {
+    "en": ". No real task submitted.",
+    "ja": "。実際のタスクは送信されません。",
+    "ko": ". 실제 작업은 제출되지 않았습니다.",
+    "es": ". No se envió ninguna tarea real.",
+    "fr": ". Aucune tâche réelle envoyée."
+  },
+  "对话已断开，请重新连接。": {
+    "en": "Chat disconnected. Reconnect.",
+    "ja": "会話が切れました。再接続してください。",
+    "ko": "대화 연결이 끊겼습니다. 다시 연결하세요.",
+    "es": "Chat desconectado. Vuelve a conectar.",
+    "fr": "Discussion interrompue. Reconnectez-vous."
+  },
+  "已回复": {
+    "en": "Replied",
+    "ja": "返信済み",
+    "ko": "응답 완료",
+    "es": "Respuesta",
+    "fr": "Réponse"
+  },
+  "确认提交这项决定？": {
+    "en": "Submit this decision?",
+    "ja": "この判断を送信しますか？",
+    "ko": "이 결정을 제출할까요?",
+    "es": "¿Enviar esta decisión?",
+    "fr": "Envoyer cette décision ?"
+  },
+  "已提交": {
+    "en": "Submitted",
+    "ja": "送信済み",
+    "ko": "제출됨",
+    "es": "Enviado",
+    "fr": "Envoyé"
+  },
+  "会议室": {
+    "en": "Meeting room",
+    "ja": "会議室",
+    "ko": "회의실",
+    "es": "Sala de reuniones",
+    "fr": "Salle de réunion"
+  },
+  "等待批示": {
+    "en": "Awaiting decision",
+    "ja": "判断待ち",
+    "ko": "결정 대기",
+    "es": "Pendiente",
+    "fr": "Décision attendue"
+  },
+  "示例": {
+    "en": "Demo",
+    "ja": "例",
+    "ko": "예시",
+    "es": "Ejemplo",
+    "fr": "Exemple"
+  },
+  "稍后决定": {
+    "en": "Decide later",
+    "ja": "後で決める",
+    "ko": "나중에 결정",
+    "es": "Decidir luego",
+    "fr": "Décider plus tard"
+  },
+  "看详情 ↗": {
+    "en": "Details ↗",
+    "ja": "詳細 ↗",
+    "ko": "상세 ↗",
+    "es": "Detalles ↗",
+    "fr": "Détails ↗"
+  },
+  "对话已结束": {
+    "en": "Chat ended",
+    "ja": "会話終了",
+    "ko": "대화 종료",
+    "es": "Chat cerrado",
+    "fr": "Discussion terminée"
+  },
+  "继续决策": {
+    "en": "Resume decision",
+    "ja": "判断を再開",
+    "ko": "결정 계속",
+    "es": "Retomar decisión",
+    "fr": "Reprendre"
+  },
+  "决策示例": {
+    "en": "Sample decision",
+    "ja": "判断例",
+    "ko": "결정 예시",
+    "es": "Decisión de ejemplo",
+    "fr": "Exemple de décision"
+  },
+  "架构演示": {
+    "en": "Architecture demo",
+    "ja": "構成デモ",
+    "ko": "구조 예시",
+    "es": "Ver arquitectura",
+    "fr": "Démo d’architecture"
+  },
+  "请按屏幕上的选项选择。": {
+    "en": "Choose an option on screen.",
+    "ja": "画面から選択してください。",
+    "ko": "화면에서 선택하세요.",
+    "es": "Elige una opción en pantalla.",
+    "fr": "Choisissez une option à l’écran."
+  },
+  "这项审批已不再待处理": {
+    "en": "Approval no longer pending",
+    "ja": "承認待ちではありません",
+    "ko": "승인 대기 상태가 아닙니다",
+    "es": "Ya no requiere aprobación",
+    "fr": "Validation devenue inutile"
+  },
+  "会议室演示 ↗": {
+    "en": "Present in room ↗",
+    "ja": "会議室で発表 ↗",
+    "ko": "회의실 발표 ↗",
+    "es": "Presentar en sala ↗",
+    "fr": "Présenter en salle ↗"
+  },
+  "会议材料": {
+    "en": "Slides",
+    "ja": "会議資料",
+    "ko": "회의 자료",
+    "es": "Material",
+    "fr": "Supports"
+  },
+  "选择要投屏的内容": {
+    "en": "Choose what to present",
+    "ja": "投影内容を選択",
+    "ko": "발표할 내용 선택",
+    "es": "Elige qué presentar",
+    "fr": "Choisissez le contenu"
+  },
+  "材料 Agent": {
+    "en": "Slide agent",
+    "ja": "資料エージェント",
+    "ko": "자료 에이전트",
+    "es": "Agente de material",
+    "fr": "Agent de présentation"
+  },
+  "准备汇报材料": {
+    "en": "Prepare slides",
+    "ja": "報告資料を準備",
+    "ko": "보고 자료 준비",
+    "es": "Preparar material",
+    "fr": "Préparer les supports"
+  },
+  "演示主题或流程": {
+    "en": "Topic or flow",
+    "ja": "テーマ・フロー",
+    "ko": "주제 또는 흐름",
+    "es": "Tema o flujo",
+    "fr": "Sujet ou processus"
+  },
+  "输入汇报内容，或输入 客户端 → 网关 → 服务": {
+    "en": "Enter a report or Client → Gateway → Service",
+    "ja": "報告内容または クライアント → ゲートウェイ → サービス",
+    "ko": "보고 내용 또는 클라이언트 → 게이트웨이 → 서비스",
+    "es": "Informe o Cliente → Puerta de enlace → Servicio",
+    "fr": "Rapport ou Client → Passerelle → Service"
+  },
+  "生成": {
+    "en": "Generate",
+    "ja": "生成",
+    "ko": "생성",
+    "es": "Generar",
+    "fr": "Créer"
+  },
+  "工作汇报": {
+    "en": "Work report",
+    "ja": "作業報告",
+    "ko": "업무 보고",
+    "es": "Informe",
+    "fr": "Rapport"
+  },
+  "任务图片": {
+    "en": "Task images",
+    "ja": "タスク画像",
+    "ko": "작업 이미지",
+    "es": "Imágenes",
+    "fr": "Images"
+  },
+  "架构与流程": {
+    "en": "Architecture & flow",
+    "ja": "構成とフロー",
+    "ko": "구조와 흐름",
+    "es": "Arquitectura y flujo",
+    "fr": "Architecture et flux"
+  },
+  "十一幅原画": {
+    "en": "11 artworks",
+    "ja": "原画11点",
+    "ko": "원화 11점",
+    "es": "11 obras",
+    "fr": "11 œuvres"
+  },
+  "继续投屏": {
+    "en": "Resume",
+    "ja": "投影再開",
+    "ko": "발표 계속",
+    "es": "Continuar",
+    "fr": "Reprendre"
+  },
+  "保存演示文档": {
+    "en": "Save slides",
+    "ja": "資料を保存",
+    "ko": "자료 저장",
+    "es": "Guardar",
+    "fr": "Enregistrer"
+  },
+  "上次材料": {
+    "en": "Last slides",
+    "ja": "前回の資料",
+    "ko": "지난 자료",
+    "es": "Última presentación",
+    "fr": "Dernier support"
+  },
+  "查看之前的备稿": {
+    "en": "Previous draft",
+    "ja": "前の下書き",
+    "ko": "이전 초안",
+    "es": "Borrador anterior",
+    "fr": "Brouillon précédent"
+  },
+  "示例 · 备稿流程": {
+    "en": "Demo · Slide workflow",
+    "ja": "例 · 資料作成",
+    "ko": "예시 · 자료 준비",
+    "es": "Ejemplo · Preparación",
+    "fr": "Exemple · Préparation"
+  },
+  "员工汇报 → 材料 Agent → 演示文档 → 会议室投屏 → 逐页讲解": {
+    "en": "Staff report → Slide agent → Slides → Projection → Narration",
+    "ja": "作業報告 → 資料担当 → 資料 → 投影 → 解説",
+    "ko": "직원 보고 → 자료 에이전트 → 문서 → 투사 → 해설",
+    "es": "Informe → Agente → Diapositivas → Proyección → Explicación",
+    "fr": "Rapport → Agent → Diapositives → Projection → Commentaire"
+  },
+  "当前版本无法展示此文档。": {
+    "en": "This version cannot display this document.",
+    "ja": "この版では表示できません。",
+    "ko": "현재 버전에서 표시할 수 없습니다.",
+    "es": "Versión incompatible con este documento.",
+    "fr": "Document incompatible avec cette version."
+  },
+  "正在收集资料…": {
+    "en": "Gathering material…",
+    "ja": "資料を収集中…",
+    "ko": "자료 수집 중…",
+    "es": "Recopilando material…",
+    "fr": "Collecte en cours…"
+  },
+  "正在编排画面，撰写逐页讲稿…": {
+    "en": "Preparing slides and speaker notes…",
+    "ja": "画面と解説を作成中…",
+    "ko": "화면 및 대본 작성 중…",
+    "es": "Preparando diapositivas y notas…",
+    "fr": "Préparation des diapositives et des notes…"
+  },
+  "图片不可用，请检查素材后重新备稿。": {
+    "en": "Image unavailable. Check the source and regenerate.",
+    "ja": "画像を確認して再作成してください。",
+    "ko": "이미지를 확인하고 다시 생성하세요.",
+    "es": "Revisa la imagen y vuelve a generar.",
+    "fr": "Vérifiez l’image et régénérez le support."
+  },
+  "追问内容": {
+    "en": "Follow-up question",
+    "ja": "追加質問",
+    "ko": "추가 질문",
+    "es": "Pregunta",
+    "fr": "Question"
+  },
+  "围绕当前画面提问…": {
+    "en": "Ask about this slide…",
+    "ja": "この画面について質問…",
+    "ko": "현재 화면에 대해 질문…",
+    "es": "Pregunta sobre esta vista…",
+    "fr": "Question sur cette vue…"
+  },
+  "开麦": {
+    "en": "Mic on",
+    "ja": "マイクオン",
+    "ko": "마이크 켜기",
+    "es": "Activar micro",
+    "fr": "Activer le micro"
+  },
+  "提问和当前画面文字将发往百炼，可能产生费用": {
+    "en": "Questions and slide text go to Model Studio. Fees may apply.",
+    "ja": "質問と画面の文字は Model Studio に送信されます。料金が発生する場合があります。",
+    "ko": "질문과 화면 텍스트가 Model Studio로 전송되며 요금이 발생할 수 있습니다.",
+    "es": "Las preguntas y el texto se envían a Model Studio. Puede haber cargos.",
+    "fr": "Questions et texte transmis à Model Studio. Frais possibles."
+  },
+  "上一步": {
+    "en": "Previous",
+    "ja": "前へ",
+    "ko": "이전",
+    "es": "Anterior",
+    "fr": "Précédent"
+  },
+  "下一步": {
+    "en": "Next",
+    "ja": "次へ",
+    "ko": "다음",
+    "es": "Siguiente",
+    "fr": "Suivant"
+  },
+  "开始讲解": {
+    "en": "Play",
+    "ja": "解説開始",
+    "ko": "해설 시작",
+    "es": "Reproducir",
+    "fr": "Écouter"
+  },
+  "追问": {
+    "en": "Ask",
+    "ja": "質問",
+    "ko": "질문",
+    "es": "Preguntar",
+    "fr": "Question"
+  },
+  "从头": {
+    "en": "Restart",
+    "ja": "最初から",
+    "ko": "처음부터",
+    "es": "Reiniciar",
+    "fr": "Rejouer"
+  },
+  "暂停讲解": {
+    "en": "Pause",
+    "ja": "一時停止",
+    "ko": "일시 정지",
+    "es": "Pausar",
+    "fr": "Pause"
+  },
+  "继续讲解": {
+    "en": "Resume",
+    "ja": "再開",
+    "ko": "계속",
+    "es": "Continuar",
+    "fr": "Reprendre"
+  },
+  "再听一遍": {
+    "en": "Replay",
+    "ja": "もう一度",
+    "ko": "다시 듣기",
+    "es": "Repetir",
+    "fr": "Réécouter"
+  },
+  "收起追问": {
+    "en": "Hide questions",
+    "ja": "質問を閉じる",
+    "ko": "질문 닫기",
+    "es": "Ocultar",
+    "fr": "Masquer"
+  },
+  "关麦": {
+    "en": "Mute",
+    "ja": "マイクオフ",
+    "ko": "음소거",
+    "es": "Silenciar",
+    "fr": "Couper le micro"
+  },
+  "当前节点：": {
+    "en": "Current step: ",
+    "ja": "現在の項目：",
+    "ko": "현재 단계: ",
+    "es": "Paso actual: ",
+    "fr": "Étape actuelle : "
+  },
+  "图中节点：": {
+    "en": "Nodes: ",
+    "ja": "ノード：",
+    "ko": "노드: ",
+    "es": "Nodos: ",
+    "fr": "Nœuds : "
+  },
+  "连接：": {
+    "en": "Links: ",
+    "ja": "接続：",
+    "ko": "연결: ",
+    "es": "Enlaces: ",
+    "fr": "Liens : "
+  },
+  "项目进度": {
+    "en": "Project progress",
+    "ja": "プロジェクト進捗",
+    "ko": "프로젝트 진행",
+    "es": "Progreso del proyecto",
+    "fr": "Avancement du projet"
+  },
+  "更新": {
+    "en": "updated",
+    "ja": "更新",
+    "ko": "업데이트",
+    "es": "actualizado",
+    "fr": "mis à jour"
+  },
+  "团队概览": {
+    "en": "Team overview",
+    "ja": "チーム概要",
+    "ko": "팀 개요",
+    "es": "Resumen del equipo",
+    "fr": "Vue d’équipe"
+  },
+  "最近任务": {
+    "en": "Latest task",
+    "ja": "直近のタスク",
+    "ko": "최근 작업",
+    "es": "Última tarea",
+    "fr": "Dernière tâche"
+  },
+  "当前任务": {
+    "en": "Current task",
+    "ja": "現在のタスク",
+    "ko": "현재 작업",
+    "es": "Tarea actual",
+    "fr": "Tâche actuelle"
+  },
+  "暂无已记录的任务描述": {
+    "en": "No task details recorded",
+    "ja": "タスクの記録なし",
+    "ko": "작업 설명 없음",
+    "es": "Sin detalles registrados",
+    "fr": "Aucun détail enregistré"
+  },
+  "等待你的决定": {
+    "en": "Your decision needed",
+    "ja": "判断待ち",
+    "ko": "결정 필요",
+    "es": "Esperando tu decisión",
+    "fr": "À vous de décider"
+  },
+  "最新进展": {
+    "en": "Latest update",
+    "ja": "最新の進捗",
+    "ko": "최신 진행",
+    "es": "Últimas novedades",
+    "fr": "Dernières nouvelles"
+  },
+  "召见{0}，查看审批 ↗": {
+    "en": "Call {0} for review ↗",
+    "ja": "{0} を呼んで承認を確認 ↗",
+    "ko": "{0} 호출 및 승인 확인 ↗",
+    "es": "Llamar a {0} para revisar ↗",
+    "fr": "Appeler {0} pour validation ↗"
+  },
+  "架构讲解  /  示例": {
+    "en": "Architecture / Demo",
+    "ja": "構成解説 / 例",
+    "ko": "구조 해설 / 예시",
+    "es": "Arquitectura / Ejemplo",
+    "fr": "Architecture / Exemple"
+  },
+  "现场讲解": {
+    "en": "Live presentation",
+    "ja": "ライブ解説",
+    "ko": "현장 해설",
+    "es": "En directo",
+    "fr": "En direct"
+  },
+  "准备中 · 暂停": {
+    "en": "Loading · Pause",
+    "ja": "準備中 · 停止",
+    "ko": "준비 중 · 정지",
+    "es": "Cargando · Pausa",
+    "fr": "Chargement · Pause"
+  },
+  "本机没有可用的讲解音色，请检查系统语音或直接阅读大屏。": {
+    "en": "No local voice. Check system voices or read the screen.",
+    "ja": "音声がありません。システム音声を確認するか画面をお読みください。",
+    "ko": "음성이 없습니다. 시스템 음성을 확인하거나 화면을 읽으세요.",
+    "es": "Sin voz local. Revisa las voces del sistema o lee la pantalla.",
+    "fr": "Aucune voix locale. Vérifiez les voix système ou lisez l’écran."
+  },
+  "提示": {
+    "en": "Tip",
+    "ja": "ヒント",
+    "ko": "안내",
+    "es": "Aviso",
+    "fr": "Conseil"
+  },
+  "可以打字或开麦提问。继续讲解会从当前节点开始。": {
+    "en": "Type or use the mic. Playback resumes here.",
+    "ja": "文字か音声で質問できます。ここから再開します。",
+    "ko": "입력하거나 마이크로 질문하세요. 여기서 재개합니다.",
+    "es": "Escribe o usa el micro. Continuaremos aquí.",
+    "fr": "Écrivez ou utilisez le micro. La lecture reprendra ici."
+  },
+  "第{0}步，{1}": {
+    "en": "Step {0}, {1}",
+    "ja": "ステップ{0}、{1}",
+    "ko": "{0}단계, {1}",
+    "es": "Paso {0}, {1}",
+    "fr": "Étape {0}, {1}"
+  },
+  "后台执行中": {
+    "en": "Running",
+    "ja": "実行中",
+    "ko": "실행 중",
+    "es": "En curso",
+    "fr": "En cours"
+  },
+  "解除 {0} 的绑定？会话和后台任务会保留。": {
+    "en": "Unlink {0}? Chats and background tasks will be kept.",
+    "ja": "{0} の連携を解除しますか？会話とバックグラウンドタスクは残ります。",
+    "ko": "{0} 연결을 해제할까요? 대화와 백그라운드 작업은 유지됩니다.",
+    "es": "¿Desvincular a {0}? Se conservan chats y tareas en segundo plano.",
+    "fr": "Dissocier {0} ? Les discussions et tâches en arrière-plan seront conservées."
+  },
+  "请先召见待审批的员工，查看具体选项。": {
+    "en": "Call the employee awaiting approval to see the options.",
+    "ja": "承認待ちのメンバーを呼んで選択肢を確認してください。",
+    "ko": "승인 대기 직원을 불러 선택지를 확인하세요.",
+    "es": "Llama al miembro pendiente para ver las opciones.",
+    "fr": "Appelez le membre en attente pour voir les options."
+  },
+  "好的，不派发。": {
+    "en": "OK, nothing sent.",
+    "ja": "送信しません。",
+    "ko": "배정하지 않겠습니다.",
+    "es": "De acuerdo, no se envía.",
+    "fr": "D’accord, aucun envoi."
+  },
+  "没有可语音确认的草稿，请在工作台核对后手动派发。": {
+    "en": "No draft for voice confirmation. Review and send manually at the desk.",
+    "ja": "音声確認できる下書きがありません。作業台で確認し手動送信してください。",
+    "ko": "음성 확인할 초안이 없습니다. 작업대에서 검토 후 직접 보내세요.",
+    "es": "No hay borrador para confirmar por voz. Revísalo y envíalo desde el panel.",
+    "fr": "Aucun brouillon à confirmer par la voix. Vérifiez et envoyez depuis le bureau."
+  },
+  "老板，我就在这里。": {
+    "en": "I’m already here.",
+    "ja": "ここにいます。",
+    "ko": "여기 있습니다.",
+    "es": "Ya estoy aquí.",
+    "fr": "Je suis déjà là."
+  },
+  "已为{0}准备好任务，请核对工作台，再明确确认。": {
+    "en": "Draft ready for {0}. Review it at the desk and confirm.",
+    "ja": "{0} の下書きを作成しました。作業台で確認し確定してください。",
+    "ko": "{0} 작업 초안이 준비됐습니다. 작업대에서 검토하고 확정하세요.",
+    "es": "Borrador para {0} listo. Revísalo y confirma en el panel.",
+    "fr": "Brouillon prêt pour {0}. Vérifiez au bureau et confirmez."
+  },
+  "尚未发送 · 90 秒内单独说「确认派发」，或点击确认派发。": {
+    "en": "Not sent. Say only “Confirm dispatch” within 90 seconds or click Confirm dispatch.",
+    "ja": "未送信。90秒以内に「派遣を確定」とだけ言うか、派遣を確定を押してください。",
+    "ko": "미전송. 90초 안에 ‘배정 확정’만 말하거나 배정 확정을 누르세요.",
+    "es": "Sin enviar. Di solo «Confirmar envío» en 90 segundos o pulsa Confirmar envío.",
+    "fr": "Non envoyé. Dites seulement « Confirmer l’envoi » sous 90 secondes ou cliquez sur Confirmer l’envoi."
+  },
+  "草稿尚未发送，请核对负责的员工、项目和任务。": {
+    "en": "Draft not sent. Check the employee, project and task.",
+    "ja": "未送信です。担当者、プロジェクト、タスクを確認してください。",
+    "ko": "미전송 초안입니다. 담당자, 프로젝트, 작업을 확인하세요.",
+    "es": "Borrador sin enviar. Revisa responsable, proyecto y tarea.",
+    "fr": "Brouillon non envoyé. Vérifiez le membre, le projet et la tâche."
+  },
+  "指定的工具和员工绑定不一致，请核对工作窗口。": {
+    "en": "Tool mismatch. Check the employee’s work window.",
+    "ja": "ツールが一致しません。作業ウィンドウを確認してください。",
+    "ko": "도구가 다릅니다. 작업 창을 확인하세요.",
+    "es": "La herramienta no coincide. Revisa la ventana de trabajo.",
+    "fr": "Outil incompatible. Vérifiez la fenêtre de travail."
+  },
+  "还没有员工使用这个工具，请到团队管理里选择工作对话。": {
+    "en": "Nobody uses this tool yet. Choose a work chat in team settings.",
+    "ja": "このツールの担当者がいません。チーム管理で会話を選んでください。",
+    "ko": "도구 담당자가 없습니다. 팀 관리에서 대화를 선택하세요.",
+    "es": "Nadie usa esta herramienta. Elige un chat en el equipo.",
+    "fr": "Personne n’utilise cet outil. Choisissez une discussion dans l’équipe."
+  },
+  "替换工作台中的未发送草稿？": {
+    "en": "Replace the unsent draft on the desk?",
+    "ja": "作業台の未送信下書きを置き換えますか？",
+    "ko": "작업대의 미전송 초안을 바꿀까요?",
+    "es": "¿Reemplazar el borrador sin enviar?",
+    "fr": "Remplacer le brouillon non envoyé ?"
+  },
+  "请回到 Lalo，核对员工和窗口。": {
+    "en": "Return to Lalo to check the employee and window.",
+    "ja": "Lalo に戻り担当者とウィンドウを確認してください。",
+    "ko": "Lalo로 돌아가 직원과 창을 확인하세요.",
+    "es": "Vuelve a Lalo y revisa el miembro y la ventana.",
+    "fr": "Revenez à Lalo pour vérifier le membre et la fenêtre."
+  },
+  "老板，请您审批。": {
+    "en": "Please review. ",
+    "ja": "承認をお願いします。",
+    "ko": "승인해 주세요. ",
+    "es": "Revisa la solicitud. ",
+    "fr": "Veuillez valider. "
+  },
+  "已提交您的选择，": {
+    "en": "Choice submitted: ",
+    "ja": "選択を送信しました：",
+    "ko": "선택 제출됨: ",
+    "es": "Opción enviada: ",
+    "fr": "Choix envoyé : "
+  },
+  "审批已暂缓，再叫我或点听汇报可以继续。": {
+    "en": "Review paused. Call me again or select Report to resume.",
+    "ja": "承認を保留しました。呼び出すか「報告を聞く」で再開できます。",
+    "ko": "승인 보류. 다시 호출하거나 보고 듣기를 누르세요.",
+    "es": "Revisión en pausa. Llámame o pulsa Informe para continuar.",
+    "fr": "Validation suspendue. Rappelez-moi ou cliquez sur Rapport."
+  },
+  "还没有绑定员工，请先组建团队。": {
+    "en": "No employees linked. Build your team first.",
+    "ja": "まずチームを作成してください。",
+    "ko": "연결된 직원이 없습니다. 팀을 먼저 구성하세요.",
+    "es": "Sin miembros vinculados. Crea el equipo primero.",
+    "fr": "Aucun membre lié. Créez d’abord votre équipe."
+  },
+  "请审批：": {
+    "en": "Review needed: ",
+    "ja": "承認依頼：",
+    "ko": "승인 요청: ",
+    "es": "Por aprobar: ",
+    "fr": "À valider : "
+  },
+  "尚未确认执行结果，请核对原窗口，避免重复派发。": {
+    "en": "Result unknown. Check the original window to avoid duplicate tasks.",
+    "ja": "結果未確認。二重送信を避けるため元の画面を確認してください。",
+    "ko": "결과 미확인. 중복 배정을 피하려면 원래 창을 확인하세요.",
+    "es": "Resultado sin confirmar. Revisa la ventana original para evitar duplicados.",
+    "fr": "Résultat incertain. Vérifiez la fenêtre d’origine pour éviter un doublon."
+  },
+  "正在执行，尚无阶段回报。": {
+    "en": "In progress. No update yet.",
+    "ja": "実行中。中間報告なし。",
+    "ko": "실행 중. 아직 보고가 없습니다.",
+    "es": "En curso, aún sin novedades.",
+    "fr": "En cours, aucune nouvelle."
+  },
+  "已提交，等待原窗口领取。": {
+    "en": "Submitted. Awaiting pickup in the original window.",
+    "ja": "送信済み。元の画面で受け取り待ちです。",
+    "ko": "제출됨. 기존 창에서 수령 대기 중입니다.",
+    "es": "Enviado. Pendiente de recogida en la ventana original.",
+    "fr": "Envoyé. En attente de retrait dans la fenêtre d’origine."
+  },
+  "当前没有在执行的任务。": {
+    "en": "No tasks running.",
+    "ja": "実行中のタスクなし。",
+    "ko": "진행 중인 작업이 없습니다.",
+    "es": "No hay tareas en curso.",
+    "fr": "Aucune tâche en cours."
+  },
+  "无法连接工作窗口。": {
+    "en": "Cannot reach the work window.",
+    "ja": "作業ウィンドウに接続できません。",
+    "ko": "작업 창에 연결할 수 없습니다.",
+    "es": "No se pudo conectar a la ventana.",
+    "fr": "Fenêtre de travail inaccessible."
+  },
+  "还没有可核实的进展。": {
+    "en": "No verified progress yet.",
+    "ja": "確認できる進捗はありません。",
+    "ko": "확인된 진행 사항이 없습니다.",
+    "es": "Sin avances verificados.",
+    "fr": "Aucune avancée vérifiée."
+  },
+  "任务是": {
+    "en": "Task: ",
+    "ja": "タスク：",
+    "ko": "작업: ",
+    "es": "Tarea: ",
+    "fr": "Tâche : "
+  },
+  "项目进度读取失败。": {
+    "en": "Could not load progress. ",
+    "ja": "進捗を読み込めません。",
+    "ko": "진행 정보를 읽지 못했습니다. ",
+    "es": "Error al leer el progreso. ",
+    "fr": "Échec du chargement. "
+  },
+  "正在读取当前窗口…": {
+    "en": "Reading window…",
+    "ja": "読み込み中…",
+    "ko": "현재 창 읽는 중…",
+    "es": "Leyendo ventana…",
+    "fr": "Lecture de la fenêtre…"
+  },
+  "绑定已变化，请重新召见。": {
+    "en": "Link changed. Call again.",
+    "ja": "連携が変わりました。再度呼んでください。",
+    "ko": "연결 변경됨. 다시 호출하세요.",
+    "es": "Vínculo modificado. Vuelve a llamar.",
+    "fr": "Lien modifié. Rappelez le membre."
+  },
+  "邀你去会议室": {
+    "en": "invites you to the meeting room",
+    "ja": "から会議室への招待",
+    "ko": "회의실 초대",
+    "es": "te invita a la sala",
+    "fr": "vous invite en salle"
+  },
+  "正在查询": {
+    "en": "Checking",
+    "ja": "照会中",
+    "ko": "조회 중",
+    "es": "Consultando",
+    "fr": "Recherche"
+  },
+  "只读查询结果": {
+    "en": "Read-only result",
+    "ja": "読み取り専用の結果",
+    "ko": "읽기 전용 결과",
+    "es": "Resultado de solo lectura",
+    "fr": "Résultat en lecture seule"
+  },
+  "查询失败": {
+    "en": "Query failed",
+    "ja": "照会失敗",
+    "ko": "조회 실패",
+    "es": "Error de consulta",
+    "fr": "Échec de la recherche"
+  },
+  "已取消查询": {
+    "en": "Query cancelled",
+    "ja": "照会を中止",
+    "ko": "조회 취소됨",
+    "es": "Consulta cancelada",
+    "fr": "Recherche annulée"
+  },
+  "我查一下，后台工作不受影响。": {
+    "en": "I’ll check. Background work continues.",
+    "ja": "確認します。バックグラウンド作業は続きます。",
+    "ko": "확인할게요. 백그라운드 작업은 계속됩니다.",
+    "es": "Voy a revisar. El trabajo en segundo plano continúa.",
+    "fr": "Je vérifie. Le travail continue en arrière-plan."
+  },
+  "没有找到这位员工，请核对左侧名单。": {
+    "en": "Employee not found. Check the list on the left.",
+    "ja": "左のメンバー一覧を確認してください。",
+    "ko": "직원이 없습니다. 왼쪽 목록을 확인하세요.",
+    "es": "No se encontró el miembro. Revisa la lista de la izquierda.",
+    "fr": "Membre introuvable. Vérifiez la liste à gauche."
+  },
+  "请在 Lalo 这里指定要查询的员工。": {
+    "en": "Tell Lalo which employee to check.",
+    "ja": "Lalo で担当者を指定してください。",
+    "ko": "Lalo에서 조회할 직원을 지정하세요.",
+    "es": "Indica a Lalo a quién consultar.",
+    "fr": "Indiquez à Lalo le membre à consulter."
+  },
+  "先听员工汇报，或告诉我需要演示什么。": {
+    "en": "Hear a report first or tell me what to present.",
+    "ja": "まず報告を聞くか、発表内容を教えてください。",
+    "ko": "먼저 보고를 듣거나 발표할 내용을 알려 주세요.",
+    "es": "Escucha un informe o dime qué presentar.",
+    "fr": "Écoutez un rapport ou indiquez le sujet à présenter."
+  },
+  "绑定窗口": {
+    "en": "Link window",
+    "ja": "連携",
+    "ko": "창 연결",
+    "es": "Vincular",
+    "fr": "Lier"
+  },
+  "把阿远喊过来汇报工作 / 让阿远检查项目": {
+    "en": "Call Alex / @Alex check the project",
+    "ja": "アキを呼ぶ / @アキ プロジェクトを確認",
+    "ko": "민수 호출 / @민수 프로젝트 확인",
+    "es": "Llamar a Álex / @Álex revisar proyecto",
+    "fr": "Appeler Alex / @Alex vérifier le projet"
+  },
+  "汇报工作 / 帮我检查项目 / 聊天": {
+    "en": "Report / Check project / Chat",
+    "ja": "報告 / プロジェクト確認 / 会話",
+    "ko": "보고 / 프로젝트 확인 / 대화",
+    "es": "Informe / Revisar proyecto / Chat",
+    "fr": "Rapport / Vérifier le projet / Discussion"
+  },
+  "写下工作要求，核对后确认派发": {
+    "en": "Write a task, review it and confirm",
+    "ja": "タスクを入力し確認して送信",
+    "ko": "작업 입력 후 검토 및 배정 확정",
+    "es": "Escribe, revisa y confirma la tarea",
+    "fr": "Saisissez, vérifiez et confirmez la tâche"
+  },
+  "语音对话及查询摘要发往百炼 · 备稿使用已配置的文本模型 · 写任务需确认": {
+    "en": "Voice and query summaries go to Model Studio · Slides use your text model · Confirm tasks before sending",
+    "ja": "音声と照会概要は Model Studio へ · 資料は設定済みモデルで作成 · 送信には確認が必要",
+    "ko": "음성 및 조회 요약은 Model Studio로 전송 · 자료는 설정된 모델 사용 · 작업 전송 전 확인",
+    "es": "Voz y resúmenes a Model Studio · Diapositivas con tu modelo · Confirma las tareas",
+    "fr": "Voix et résumés vers Model Studio · Supports via votre modèle · Tâches à confirmer"
+  },
+  "召见员工": {
+    "en": "Call staff",
+    "ja": "呼び出す",
+    "ko": "직원 호출",
+    "es": "Llamar",
+    "fr": "Appeler"
+  },
+  "听汇报": {
+    "en": "Report",
+    "ja": "報告を聞く",
+    "ko": "보고 듣기",
+    "es": "Informe",
+    "fr": "Rapport"
+  },
+  "点击左侧员工名字，或说「把{0}喊过来汇报工作」。": {
+    "en": "Click a name on the left or say “Call {0}”.",
+    "ja": "左の名前を押すか「{0}を呼ぶ」と言ってください。",
+    "ko": "왼쪽 이름을 누르거나 “{0} 호출”이라고 말하세요.",
+    "es": "Pulsa un nombre a la izquierda o di «Llamar a {0}».",
+    "fr": "Cliquez sur un nom à gauche ou dites « Appeler {0} »."
+  },
+  "回到 Lalo": {
+    "en": "Back to Lalo",
+    "ja": "Lalo に戻る",
+    "ko": "Lalo로 복귀",
+    "es": "Volver a Lalo",
+    "fr": "Retour à Lalo"
+  },
+  "本次汇报": {
+    "en": "Current report",
+    "ja": "今回の報告",
+    "ko": "이번 보고",
+    "es": "Informe actual",
+    "fr": "Rapport actuel"
+  },
+  "邀请去会议室 ↗": {
+    "en": "Invite to meeting ↗",
+    "ja": "会議室に招待 ↗",
+    "ko": "회의실 초대 ↗",
+    "es": "Invitar a la sala ↗",
+    "fr": "Inviter en salle ↗"
+  },
+  "查看明细": {
+    "en": "Details",
+    "ja": "詳細",
+    "ko": "상세",
+    "es": "Detalles",
+    "fr": "Détails"
+  },
+  "已恢复未发送草稿，请核对后点击派发。": {
+    "en": "Unsent draft restored. Review before sending.",
+    "ja": "未送信下書きを復元しました。確認して送信してください。",
+    "ko": "초안 복원됨. 검토 후 보내세요.",
+    "es": "Borrador recuperado. Revísalo antes de enviar.",
+    "fr": "Brouillon restauré. Vérifiez avant envoi."
+  },
+  "老板，要叫{0}过来汇报吗？": {
+    "en": "Call {0} for a report?",
+    "ja": "{0} を呼んで報告を聞きますか？",
+    "ko": "{0} 직원을 불러 보고를 들을까요?",
+    "es": "¿Llamamos a {0} para el informe?",
+    "fr": "Appeler {0} pour un rapport ?"
+  },
+  "老板，{0}在等您审批。可以叫员工过来，或去会议室听项目进度。": {
+    "en": "{0} needs approval. Call them or visit the meeting room for updates.",
+    "ja": "{0} が承認待ちです。呼び出すか会議室で進捗を聞けます。",
+    "ko": "{0} 승인 대기 중입니다. 호출하거나 회의실에서 진행 상황을 확인하세요.",
+    "es": "{0} espera aprobación. Llama o ve a la sala para ver el progreso.",
+    "fr": "{0} attend une validation. Appelez ou consultez l’avancement en salle."
+  },
+  "这个会话还没有绑定员工。": {
+    "en": "No employee linked to this chat.",
+    "ja": "この会話には担当者がいません。",
+    "ko": "연결된 직원이 없습니다.",
+    "es": "Chat sin miembro vinculado.",
+    "fr": "Aucun membre lié à cette discussion."
+  },
+  "的任务已在 Codex 原窗口排队，等待执行。": {
+    "en": "· Queued in the original Codex window.",
+    "ja": "のタスクは元の Codex で順番待ちです。",
+    "ko": "작업이 기존 Codex 창에서 대기 중입니다.",
+    "es": "· En cola en la ventana de Codex.",
+    "fr": "· En attente dans la fenêtre Codex d’origine."
+  },
+  "的任务已送达，请在原对话领取。": {
+    "en": "· Delivered. Pick up in the original chat.",
+    "ja": "のタスクを元の会話で受け取ってください。",
+    "ko": "작업 전달됨. 기존 대화에서 수령하세요.",
+    "es": "· Tarea entregada. Recógela en el chat original.",
+    "fr": "· Tâche livrée. À récupérer dans la discussion d’origine."
+  },
+  "的任务已交给后台。可以继续听汇报或回到 Lalo。": {
+    "en": "· Task received. Keep listening or return to Lalo.",
+    "ja": "のタスクを受信しました。報告を聞くか Lalo に戻れます。",
+    "ko": "작업 접수됨. 보고를 계속 듣거나 Lalo로 돌아가세요.",
+    "es": "· Tarea recibida. Sigue escuchando o vuelve a Lalo.",
+    "fr": "· Tâche reçue. Continuez ou revenez à Lalo."
+  },
+  "老板，我是 Lalo。截至{0}，团队共 {1} 人，{2}。下面逐一汇报。": {
+    "en": "Lalo here. At {0}, team size: {1}. {2}. Here are the individual reports.",
+    "ja": "Lalo です。{0}現在、全{1}名、{2}。順に報告します。",
+    "ko": "Lalo입니다. {0} 기준 총 {1}명, {2}. 차례로 보고합니다.",
+    "es": "Soy Lalo. A las {0} somos {1}. {2}. Estos son los informes.",
+    "fr": "Ici Lalo. À {0}, l’équipe compte {1} membres. {2}. Voici les rapports."
+  },
+  "有待审批事项": {
+    "en": "needs approval",
+    "ja": "は承認待ちです",
+    "ko": "승인 대기 중",
+    "es": "necesita aprobación",
+    "fr": "attend une validation"
+  },
+  "有新汇报": {
+    "en": "has a new report",
+    "ja": "から新しい報告です",
+    "ko": "새 보고 있음",
+    "es": "tiene un informe",
+    "fr": "a un nouveau rapport"
+  },
+  "，点击名字查看。": {
+    "en": ". Click the name to view.",
+    "ja": "。名前をクリックしてください。",
+    "ko": ". 이름을 클릭해 확인하세요.",
+    "es": ". Pulsa el nombre para verlo.",
+    "fr": ". Cliquez sur le nom pour voir."
+  },
+  "已连接到所选工作对话": {
+    "en": "linked to the selected chat",
+    "ja": "を選択した会話に連携しました",
+    "ko": "선택한 대화에 연결됨",
+    "es": "vinculado al chat elegido",
+    "fr": "lié à la discussion choisie"
+  },
+  "已连接到「{0}」": {
+    "en": "linked to “{0}”",
+    "ja": "を「{0}」に連携しました",
+    "ko": "“{0}”에 연결됨",
+    "es": "vinculado a «{0}»",
+    "fr": "lié à «{0}»"
+  },
+  "拖动查看 Codex 的不同角度": {
+    "en": "Drag to rotate Codex",
+    "ja": "ドラッグで Codex を回転",
+    "ko": "드래그하여 Codex 회전",
+    "es": "Arrastra para girar a Codex",
+    "fr": "Faites glisser pour tourner Codex"
+  },
+  "切换面部特写": {
+    "en": "Toggle close-up",
+    "ja": "顔の拡大切替",
+    "ko": "얼굴 확대 전환",
+    "es": "Alternar primer plano",
+    "fr": "Basculer le gros plan"
+  },
+  "开始汇报": {
+    "en": "Start report",
+    "ja": "報告開始",
+    "ko": "보고 시작",
+    "es": "Iniciar informe",
+    "fr": "Lancer le rapport"
+  },
+  "倾听": {
+    "en": "Listen",
+    "ja": "聞く",
+    "ko": "듣기",
+    "es": "Escuchar",
+    "fr": "Écouter"
+  },
+  "思考": {
+    "en": "Think",
+    "ja": "考える",
+    "ko": "생각",
+    "es": "Pensar",
+    "fr": "Réfléchir"
+  },
+  "老板，准备好听今天的汇报了吗？": {
+    "en": "Ready for today’s report?",
+    "ja": "今日の報告を聞きますか？",
+    "ko": "오늘 보고를 들으실까요?",
+    "es": "¿Listo para el informe de hoy?",
+    "fr": "Prêt pour le rapport du jour ?"
+  },
+  "Codex 来汇报": {
+    "en": "Codex report",
+    "ja": "Codex の報告",
+    "ko": "Codex 보고",
+    "es": "Informe de Codex",
+    "fr": "Rapport Codex"
+  },
+  "模型加载失败，请刷新页面。": {
+    "en": "Model failed to load. Refresh the page.",
+    "ja": "モデル読み込み失敗。再読み込みしてください。",
+    "ko": "모델 로드 실패. 새로 고침하세요.",
+    "es": "Error al cargar el modelo. Actualiza la página.",
+    "fr": "Échec du chargement du modèle. Actualisez la page."
+  },
+  "紫发猫耳": {
+    "en": "Purple hair, cat ears",
+    "ja": "紫髪と猫耳",
+    "ko": "보라 머리와 고양이 귀",
+    "es": "Pelo morado y orejas de gato",
+    "fr": "Cheveux violets et oreilles de chat"
+  },
+  "紫星礼服": {
+    "en": "Violet star suit",
+    "ja": "紫の星の礼服",
+    "ko": "보랏빛 별 예복",
+    "es": "Traje violeta con estrellas",
+    "fr": "Tenue violette étoilée"
+  },
+  "银白西装": {
+    "en": "Silver suit",
+    "ja": "銀白のスーツ",
+    "ko": "은백색 정장",
+    "es": "Traje plateado",
+    "fr": "Costume argenté"
+  },
+  "黑金礼服": {
+    "en": "Black and gold",
+    "ja": "黒と金の礼服",
+    "ko": "검정 금빛 예복",
+    "es": "Negro y dorado",
+    "fr": "Noir et or"
+  },
+  "银发龙角": {
+    "en": "Silver hair, dragon horns",
+    "ja": "銀髪と竜の角",
+    "ko": "은발과 용의 뿔",
+    "es": "Pelo plata y cuernos de dragón",
+    "fr": "Cheveux argentés et cornes de dragon"
+  },
+  "橙发向日葵": {
+    "en": "Orange hair, sunflower",
+    "ja": "オレンジ髪とひまわり",
+    "ko": "주황 머리와 해바라기",
+    "es": "Pelo naranja y girasol",
+    "fr": "Cheveux orange et tournesol"
+  },
+  "蓝发蝴蝶结": {
+    "en": "Blue hair, bow",
+    "ja": "青髪とリボン",
+    "ko": "파란 머리와 리본",
+    "es": "Pelo azul y lazo",
+    "fr": "Cheveux bleus et nœud"
+  },
+  "西装版": {
+    "en": "Suit",
+    "ja": "スーツ",
+    "ko": "정장",
+    "es": "Traje",
+    "fr": "Costume"
+  },
+  "写实": {
+    "en": "Realistic",
+    "ja": "リアル",
+    "ko": "사실적",
+    "es": "Realista",
+    "fr": "Réaliste"
+  },
+  "经典版": {
+    "en": "Classic",
+    "ja": "クラシック",
+    "ko": "클래식",
+    "es": "Clásico",
+    "fr": "Classique"
+  },
+  "卡通": {
+    "en": "Cartoon",
+    "ja": "アニメ",
+    "ko": "만화",
+    "es": "Dibujo",
+    "fr": "Dessin animé"
+  },
+  "星璃": {
+    "en": "Xingli",
+    "ja": "シンリー",
+    "ko": "싱리",
+    "es": "Xingli",
+    "fr": "Xingli"
+  },
+  "白璃": {
+    "en": "Baili",
+    "ja": "バイリー",
+    "ko": "바이리",
+    "es": "Baili",
+    "fr": "Baili"
+  },
+  "小葵": {
+    "en": "Aoi",
+    "ja": "アオイ",
+    "ko": "아오이",
+    "es": "Aoi",
+    "fr": "Aoi"
+  },
+  "正在连接指挥台…": {
+    "en": "Connecting to the console…",
+    "ja": "管理画面に接続中…",
+    "ko": "콘솔 연결 중…",
+    "es": "Conectando a la consola…",
+    "fr": "Connexion à la console…"
+  },
+  "游戏服务未能连接。请检查 Python 环境和指挥台启动日志。": {
+    "en": "Game connection failed. Check Python and the console startup log.",
+    "ja": "接続失敗。Python 環境と起動ログを確認してください。",
+    "ko": "게임 연결 실패. Python 환경과 콘솔 시작 로그를 확인하세요.",
+    "es": "Error de conexión. Revisa Python y el registro de inicio de la consola.",
+    "fr": "Connexion impossible. Vérifiez Python et le journal de démarrage de la console."
+  },
+  "选择员工工作的项目文件夹": {
+    "en": "Choose the employee’s project folder",
+    "ja": "担当者のプロジェクトフォルダーを選択",
+    "ko": "직원 프로젝트 폴더 선택",
+    "es": "Elige la carpeta del proyecto",
+    "fr": "Choisissez le dossier du projet"
+  },
+  "老板": {
+    "en": "Boss",
+    "ja": "社長",
+    "ko": "사장님",
+    "es": "Jefe",
+    "fr": "Patron"
+  },
+  "双层 Agent 如何协作": {
+    "en": "How two agent layers work together",
+    "ja": "二層のエージェントの連携",
+    "ko": "두 계층의 에이전트 협업",
+    "es": "Cómo colaboran dos niveles de agentes",
+    "fr": "Collaboration entre deux niveaux d’agents"
+  },
+  "上层 Agent": {
+    "en": "Front-end agent",
+    "ja": "上位エージェント",
+    "ko": "상위 에이전트",
+    "es": "Agente superior",
+    "fr": "Agent supérieur"
+  },
+  "调度服务": {
+    "en": "Dispatcher",
+    "ja": "配信サービス",
+    "ko": "배정 서비스",
+    "es": "Distribuidor",
+    "fr": "Répartiteur"
+  },
+  "下层 Agent": {
+    "en": "Worker agent",
+    "ja": "下位エージェント",
+    "ko": "하위 에이전트",
+    "es": "Agente ejecutor",
+    "fr": "Agent exécutant"
+  },
+  "工作记录": {
+    "en": "Work log",
+    "ja": "作業記録",
+    "ko": "작업 기록",
+    "es": "Registro",
+    "fr": "Journal"
+  },
+  "提出需求": {
+    "en": "Make a request",
+    "ja": "依頼",
+    "ko": "요청",
+    "es": "Solicitud",
+    "fr": "Demande"
+  },
+  "对话与起草": {
+    "en": "Chat and draft",
+    "ja": "会話と下書き",
+    "ko": "대화와 초안",
+    "es": "Chat y borrador",
+    "fr": "Discussion et brouillon"
+  },
+  "核对任务": {
+    "en": "Review task",
+    "ja": "タスク確認",
+    "ko": "작업 확인",
+    "es": "Revisión",
+    "fr": "Vérification"
+  },
+  "Codex 或 Agy": {
+    "en": "Codex or Agy",
+    "ja": "Codex または Agy",
+    "ko": "Codex 또는 Agy",
+    "es": "Codex o Agy",
+    "fr": "Codex ou Agy"
+  },
+  "进度与汇报": {
+    "en": "Updates and reports",
+    "ja": "進捗と報告",
+    "ko": "진행과 보고",
+    "es": "Progreso e informes",
+    "fr": "Suivi et rapports"
+  },
+  "举个例子。老板问，登录接口为什么会超时？我们从这个问题开始。": {
+    "en": "Let’s start with a question. Why does the login API time out?",
+    "ja": "例として、ログイン API がタイムアウトする原因を考えます。",
+    "ko": "로그인 API가 왜 시간 초과되는지 묻는 경우를 살펴봅시다.",
+    "es": "Empecemos con una pregunta. ¿Por qué tarda demasiado la API de acceso?",
+    "fr": "Pourquoi l’API de connexion dépasse-t-elle le délai ? Partons de cette question."
+  },
+  "上层负责和你交流。如果已有的汇报不能解释原因，它会起草一项排查任务。": {
+    "en": "The front-end agent talks to you and drafts an investigation if reports don’t explain the cause.",
+    "ja": "上位が対話し、報告で原因がわからなければ調査の下書きを作ります。",
+    "ko": "상위 에이전트가 대화하며 보고로 원인을 알 수 없으면 조사 초안을 작성합니다.",
+    "es": "El agente superior conversa contigo y propone investigar si los informes no explican la causa.",
+    "fr": "L’agent supérieur dialogue avec vous et prépare une enquête si les rapports n’expliquent pas la cause."
+  },
+  "你核对项目、执行会话和任务内容。确认之后，这份草稿才会交给后台。": {
+    "en": "Review the project, chat and task. The draft is sent only after confirmation.",
+    "ja": "プロジェクト、会話、内容を確認し、確定後にのみ送信します。",
+    "ko": "프로젝트와 대화 및 작업을 확인합니다. 확정해야 전송됩니다.",
+    "es": "Revisa proyecto, chat y tarea. El borrador solo se envía tras confirmar.",
+    "fr": "Vérifiez le projet, la discussion et la tâche. Seule votre confirmation déclenche l’envoi."
+  },
+  "调度服务把任务交给选定的开发工具。收到任务和完成任务是两个不同的状态。": {
+    "en": "The dispatcher forwards the task to your chosen tool. Received and completed are separate states.",
+    "ja": "選んだツールに配信します。受信と完了は別の状態です。",
+    "ko": "선택한 도구에 작업을 전달합니다. 접수와 완료는 별개입니다.",
+    "es": "Se envía la tarea a la herramienta elegida. Recibir y completar son estados distintos.",
+    "fr": "La tâche est transmise à l’outil choisi. Réception et fin sont deux états distincts."
+  },
+  "下层在项目里检查代码和日志。这时你可以随时打断我的汇报，后台工作会继续。": {
+    "en": "The worker checks code and logs. Interrupt my report anytime. Work continues in the background.",
+    "ja": "下位がコードとログを確認します。報告を中断しても作業は続きます。",
+    "ko": "하위 에이전트가 코드와 로그를 확인합니다. 보고를 중단해도 작업은 계속됩니다.",
+    "es": "El ejecutor revisa código y registros. Aunque interrumpas el informe, el trabajo sigue.",
+    "fr": "L’agent vérifie le code et les journaux. Le travail continue même si vous interrompez mon rapport."
+  },
+  "执行结果和待审批事项保存在工作记录中。下次你问我错过了什么，我就能根据这些记录复盘。": {
+    "en": "Results and pending approvals go into the work log so I can recap what you missed.",
+    "ja": "結果と承認待ちを記録し、後で振り返れます。",
+    "ko": "결과와 승인 대기를 기록해 놓친 내용을 요약합니다.",
+    "es": "Los resultados y aprobaciones pendientes quedan registrados para resumir lo que te perdiste.",
+    "fr": "Les résultats et validations en attente sont consignés pour résumer ce que vous avez manqué."
+  },
+  "召见{0}": {
+    "en": "Call {0}",
+    "ja": "{0}を呼ぶ",
+    "ko": "{0} 호출",
+    "es": "Llamar a {0}",
+    "fr": "Appeler {0}"
+  },
+  "选择{0}": {
+    "en": "Choose {0}",
+    "ja": "{0}を選択",
+    "ko": "{0} 선택",
+    "es": "Elegir {0}",
+    "fr": "Choisir {0}"
+  },
+  "取消派发": {
+    "en": "Cancel dispatch",
+    "ja": "派遣をキャンセル",
+    "ko": "배정 취소",
+    "es": "Cancelar envío",
+    "fr": "Annuler l’envoi"
+  },
+  "检查项目": {
+    "en": "Check project",
+    "ja": "プロジェクト確認",
+    "ko": "프로젝트 확인",
+    "es": "Revisar proyecto",
+    "fr": "Vérifier le projet"
+  },
+  "完整复盘": {
+    "en": "Full recap",
+    "ja": "全体の振り返り",
+    "ko": "전체 요약",
+    "es": "Resumen completo",
+    "fr": "Bilan complet"
+  },
+  "技能": {
+    "en": "Skills",
+    "ja": "スキル",
+    "ko": "스킬",
+    "es": "Habilidades",
+    "fr": "Compétences"
+  },
+  "任务": {
+    "en": "Task",
+    "ja": "タスク",
+    "ko": "작업",
+    "es": "Tarea",
+    "fr": "Tâche"
+  },
+  "最近完成": {
+    "en": "Recently completed",
+    "ja": "最近の完了",
+    "ko": "최근 완료",
+    "es": "Finalizado recientemente",
+    "fr": "Terminé récemment"
+  },
+  "暂未读到最近回复，无法判断任务进度。": {
+    "en": "No recent reply. Progress unknown.",
+    "ja": "直近の返信がなく進捗は不明です。",
+    "ko": "최근 답변이 없어 진행 상황을 알 수 없습니다.",
+    "es": "Sin respuesta reciente. Progreso desconocido.",
+    "fr": "Aucune réponse récente. Progression inconnue."
+  },
+  "原会话标题": {
+    "en": "Original chat",
+    "ja": "元の会話",
+    "ko": "원래 대화",
+    "es": "Chat original",
+    "fr": "Discussion d’origine"
+  },
+  "原会话最近回复": {
+    "en": "Latest reply",
+    "ja": "直近の返信",
+    "ko": "최근 답변",
+    "es": "Última respuesta",
+    "fr": "Dernière réponse"
+  },
+  "窗口已绑定，暂未读取到汇报，无法判断任务进度。": {
+    "en": "Window linked. No report yet to verify progress.",
+    "ja": "連携済み。報告がないため進捗は不明です。",
+    "ko": "창 연결됨. 보고가 없어 진행 상황을 알 수 없습니다.",
+    "es": "Ventana vinculada. Aún no hay informe de progreso.",
+    "fr": "Fenêtre liée. Aucun rapport pour vérifier l’avancement."
+  },
+  "请先绑定角色。": {
+    "en": "Link a character first.",
+    "ja": "まずキャラクターを連携してください。",
+    "ko": "캐릭터를 먼저 연결하세요.",
+    "es": "Vincula un personaje primero.",
+    "fr": "Liez d’abord un personnage."
+  },
+  "无效的会话或权限。": {
+    "en": "Invalid chat or permission.",
+    "ja": "会話または権限が無効です。",
+    "ko": "잘못된 대화 또는 권한입니다.",
+    "es": "Chat o permiso no válido.",
+    "fr": "Discussion ou droit incorrect."
+  },
+  "请为员工取一个独立的名字。": {
+    "en": "Give the employee a unique name.",
+    "ja": "固有の名前を指定してください。",
+    "ko": "고유한 이름을 입력하세요.",
+    "es": "Elige un nombre único.",
+    "fr": "Donnez un nom unique."
+  },
+  "该会话已移除，请重新选择。": {
+    "en": "Chat removed. Choose again.",
+    "ja": "会話が削除されました。選び直してください。",
+    "ko": "삭제된 대화입니다. 다시 선택하세요.",
+    "es": "Chat eliminado. Elige otro.",
+    "fr": "Discussion supprimée. Choisissez à nouveau."
+  },
+  "名字或窗口已被其他员工绑定。": {
+    "en": "Name or window already assigned.",
+    "ja": "名前またはウィンドウは使用中です。",
+    "ko": "이미 사용 중인 이름 또는 창입니다.",
+    "es": "Nombre o ventana en uso.",
+    "fr": "Nom ou fenêtre déjà attribué."
+  },
+  "百炼连接异常，请检查网络、模型权限和余额后重试。": {
+    "en": "Model Studio connection failed. Check network, model access and balance.",
+    "ja": "Model Studio 接続失敗。ネットワーク、モデル権限、残高を確認してください。",
+    "ko": "Model Studio 연결 실패. 네트워크, 모델 권한 및 잔액을 확인하세요.",
+    "es": "Error de Model Studio. Revisa la red, los permisos y el saldo.",
+    "fr": "Échec de Model Studio. Vérifiez le réseau, les droits et le solde."
+  },
+  "请先在 Lalo 配置百炼连接。": {
+    "en": "Set up Model Studio in Lalo first.",
+    "ja": "Lalo で Model Studio を設定してください。",
+    "ko": "Lalo에서 Model Studio를 먼저 설정하세요.",
+    "es": "Configura Model Studio en Lalo.",
+    "fr": "Configurez Model Studio dans Lalo."
+  },
+  "员工绑定已改变，请重新进入会议室。": {
+    "en": "Employee link changed. Rejoin the meeting.",
+    "ja": "連携が変わりました。入室し直してください。",
+    "ko": "직원 연결이 바뀌었습니다. 다시 입장하세요.",
+    "es": "Vínculo modificado. Vuelve a entrar en la sala.",
+    "fr": "Lien modifié. Retournez en salle."
+  },
+  "十一种汇报场景": {
+    "en": "11 report scenes",
+    "ja": "11の報告シーン",
+    "ko": "11가지 보고 장면",
+    "es": "11 escenas de informes",
+    "fr": "11 scènes de rapport"
+  },
+  "场景原画库": {
+    "en": "Art gallery",
+    "ja": "原画集",
+    "ko": "원화 갤러리",
+    "es": "Galería",
+    "fr": "Galerie"
+  },
+  "指定材料": {
+    "en": "Provided material",
+    "ja": "指定資料",
+    "ko": "지정 자료",
+    "es": "Material seleccionado",
+    "fr": "Contenu fourni"
+  },
+  "团队进度": {
+    "en": "Team progress",
+    "ja": "チーム進捗",
+    "ko": "팀 진행",
+    "es": "Progreso del equipo",
+    "fr": "Avancement de l’équipe"
+  },
+  "员工最近汇报": {
+    "en": "Latest staff report",
+    "ja": "最新の報告",
+    "ko": "최근 직원 보고",
+    "es": "Último informe",
+    "fr": "Dernier rapport"
+  },
+  "任务图片讲解": {
+    "en": "Task image walkthrough",
+    "ja": "タスク画像解説",
+    "ko": "작업 이미지 해설",
+    "es": "Explicación de imágenes",
+    "fr": "Présentation des images"
+  },
+  "未找到任务图片。可选择下方的十一幅原画，或在员工汇报中附上项目内的 Markdown 图片和说明。": {
+    "en": "No task images. Choose the gallery or include project images and captions in Markdown reports.",
+    "ja": "画像がありません。原画を選ぶか報告にプロジェクト内の画像と説明を Markdown で追加してください。",
+    "ko": "이미지가 없습니다. 원화를 선택하거나 보고에 프로젝트 이미지와 설명을 Markdown으로 추가하세요.",
+    "es": "Sin imágenes. Elige la galería o añade imágenes del proyecto y descripciones en Markdown.",
+    "fr": "Aucune image. Choisissez la galerie ou ajoutez des images du projet avec légendes en Markdown."
+  },
+  "暂无工作记录。可以输入汇报内容，或选择原画和流程图。": {
+    "en": "No work history. Enter a report or select art or a flowchart.",
+    "ja": "記録なし。報告を入力するか原画やフロー図を選んでください。",
+    "ko": "기록 없음. 보고를 입력하거나 원화 또는 순서도를 선택하세요.",
+    "es": "Sin historial. Escribe un informe o elige obras o diagramas.",
+    "fr": "Aucun historique. Saisissez un rapport ou choisissez une œuvre ou un schéma."
+  },
+  "材料格式无效，请调整后重试。": {
+    "en": "Invalid format. Revise and retry.",
+    "ja": "形式を修正してください。",
+    "ko": "잘못된 형식입니다. 수정 후 다시 시도하세요.",
+    "es": "Formato no válido. Corrígelo y reintenta.",
+    "fr": "Format incorrect. Corrigez puis réessayez."
+  },
+  "无法取得汇报材料，请检查员工绑定或稍后重试。": {
+    "en": "No material available. Check employee links or retry later.",
+    "ja": "資料を取得できません。連携を確認するか後で再試行してください。",
+    "ko": "자료를 가져올 수 없습니다. 직원 연결을 확인하거나 나중에 다시 시도하세요.",
+    "es": "Revisa los vínculos o inténtalo más tarde.",
+    "fr": "Supports indisponibles. Vérifiez les liens ou réessayez plus tard."
+  },
+  "正在备稿，请稍后重试。": {
+    "en": "Preparing slides. Try later.",
+    "ja": "作成中です。後で再試行してください。",
+    "ko": "자료 준비 중입니다. 나중에 다시 시도하세요.",
+    "es": "Preparando. Reinténtalo después.",
+    "fr": "Préparation en cours. Réessayez plus tard."
+  },
+  "材料已过期，请重新生成。": {
+    "en": "Slides expired. Generate again.",
+    "ja": "期限切れです。再作成してください。",
+    "ko": "자료가 만료되었습니다. 다시 생성하세요.",
+    "es": "Material caducado. Vuelve a generarlo.",
+    "fr": "Support expiré. Régénérez-le."
+  },
+  "从{0}开始，下一步是{1}。": {
+    "en": "Start at {0}, then go to {1}.",
+    "ja": "{0} から始まり、次は {1} です。",
+    "ko": "{0}에서 시작해 {1}로 이동합니다.",
+    "es": "Empieza en {0} y pasa a {1}.",
+    "fr": "Commencez par {0}, puis passez à {1}."
+  },
+  "{0}之后进入{1}。": {
+    "en": "After {0} comes {1}. ",
+    "ja": "{0} の後は {1} です。",
+    "ko": "{0} 다음은 {1}입니다. ",
+    "es": "Después de {0} viene {1}. ",
+    "fr": "Après {0} vient {1}. "
+  },
+  "接下来是{0}。": {
+    "en": "Next is {0}.",
+    "ja": "次は {0} です。",
+    "ko": "다음은 {0}입니다.",
+    "es": "Sigue {0}.",
+    "fr": "Puis vient {0}."
+  },
+  "流程说明": {
+    "en": "Flow overview",
+    "ja": "フロー概要",
+    "ko": "흐름 개요",
+    "es": "Descripción del flujo",
+    "fr": "Aperçu du processus"
+  },
+  "流程讲解": {
+    "en": "Flow walkthrough",
+    "ja": "フロー解説",
+    "ko": "흐름 해설",
+    "es": "Explicación del flujo",
+    "fr": "Présentation du processus"
+  },
+  "模型备稿失败，已切换到本地整理。": {
+    "en": "Model unavailable. Slides prepared locally.",
+    "ja": "モデルエラーのためローカルで作成しました。",
+    "ko": "모델 실패로 로컬에서 준비했습니다.",
+    "es": "Falló el modelo. Preparación local.",
+    "fr": "Modèle indisponible. Préparation locale."
+  },
+  "缺少能核实的节点关系，请输入“客户端 → 网关 → 服务”这样的流程，或配置文本模型后重试。": {
+    "en": "Enter a flow like Client → Gateway → Service or configure a text model.",
+    "ja": "クライアント → ゲートウェイ → サービス のように入力するかモデルを設定してください。",
+    "ko": "클라이언트 → 게이트웨이 → 서비스처럼 입력하거나 텍스트 모델을 설정하세요.",
+    "es": "Escribe un flujo como Cliente → Puerta de enlace → Servicio o configura un modelo.",
+    "fr": "Entrez un flux comme Client → Passerelle → Service ou configurez un modèle."
+  },
+  "工作进展": {
+    "en": "Work progress",
+    "ja": "作業進捗",
+    "ko": "작업 진행",
+    "es": "Progreso",
+    "fr": "Avancement"
+  },
+  "材料较长，仅展示前32段。": {
+    "en": "Showing only the first 32 sections.",
+    "ja": "最初の32段落のみ表示します。",
+    "ko": "처음 32개 단락만 표시합니다.",
+    "es": "Solo se muestran los primeros 32 apartados.",
+    "fr": "Seules les 32 premières sections sont affichées."
+  },
+  "下一步计划": {
+    "en": "Next steps",
+    "ja": "次の予定",
+    "ko": "다음 계획",
+    "es": "Próximos pasos",
+    "fr": "Prochaines étapes"
+  },
+  "请确认哪些结果可以验收，哪些还需要补充验证。可点追问，指定一个问题继续讨论。": {
+    "en": "Which results can we accept and which need verification? Select Ask to discuss.",
+    "ja": "受け入れる結果と追加確認が必要な点を確認してください。質問で続けられます。",
+    "ko": "수용할 결과와 추가 검증할 사항을 확인하세요. 질문을 눌러 계속하세요.",
+    "es": "Confirma qué aceptar y qué verificar. Pulsa Preguntar para continuar.",
+    "fr": "Précisez les résultats à accepter ou vérifier. Cliquez sur Question pour continuer."
+  },
+  "没有可用的任务资料。请选择图片、流程图，或输入要汇报的内容。": {
+    "en": "No material. Choose images, a flowchart or enter a report.",
+    "ja": "画像やフロー図を選ぶか報告を入力してください。",
+    "ko": "이미지나 순서도를 선택하거나 보고를 입력하세요.",
+    "es": "Elige imágenes, un diagrama o escribe un informe.",
+    "fr": "Sélectionnez des images, un schéma ou saisissez un rapport."
+  },
+  "请向当前员工提问，或回到 Lalo 指定其他员工。": {
+    "en": "Ask this employee or return to Lalo to choose another.",
+    "ja": "この担当者に聞くか Lalo で選び直してください。",
+    "ko": "현재 직원에게 묻거나 Lalo에서 다시 선택하세요.",
+    "es": "Pregunta al miembro actual o elige otro en Lalo.",
+    "fr": "Interrogez ce membre ou choisissez-en un autre dans Lalo."
+  },
+  "请指定要查询的员工名字。": {
+    "en": "Name the employee to check.",
+    "ja": "担当者名を指定してください。",
+    "ko": "직원 이름을 지정하세요.",
+    "es": "Indica el nombre del miembro.",
+    "fr": "Précisez le nom du membre."
+  },
+  "Codex 在当前项目识别到 {0} 个启用的技能（按插件和名称去重）。": {
+    "en": "Codex found {0} active skills, unique by plugin and name. ",
+    "ja": "Codex の有効なスキルはプラグインと名前別に{0}件です。",
+    "ko": "플러그인과 이름별 활성 Codex 스킬 {0}개입니다. ",
+    "es": "Codex detectó {0} habilidades activas por complemento y nombre. ",
+    "fr": "Codex a trouvé {0} compétences actives par extension et nom. "
+  },
+  "相关技能包括": {
+    "en": "Related skills: ",
+    "ja": "関連スキル：",
+    "ko": "관련 스킬: ",
+    "es": "Relacionadas: ",
+    "fr": "Compétences associées : "
+  },
+  "例如": {
+    "en": "Examples: ",
+    "ja": "例：",
+    "ko": "예: ",
+    "es": "Ejemplos: ",
+    "fr": "Exemples : "
+  },
+  "。完整列表在工作台。": {
+    "en": ". Full list on the desk.",
+    "ja": "。一覧は作業台にあります。",
+    "ko": ". 전체 목록은 작업대에 있습니다.",
+    "es": ". Lista completa en el panel.",
+    "fr": ". Liste complète au bureau."
+  },
+  "无法读取该项目的 Git 信息，请检查仓库目录。": {
+    "en": "Cannot read Git data. Check the repository.",
+    "ja": "Git 情報を取得できません。リポジトリを確認してください。",
+    "ko": "Git 정보 오류. 저장소를 확인하세요.",
+    "es": "No se pudo leer Git. Revisa el repositorio.",
+    "fr": "Git illisible. Vérifiez le dépôt."
+  },
+  "当前分支 {0}，项目中有 {1} 条变更记录。": {
+    "en": "Branch: {0}. Changes: {1}. ",
+    "ja": "ブランチ {0}、変更{1}件。",
+    "ko": "브랜치 {0}, 변경 {1}건. ",
+    "es": "Rama: {0}. Cambios: {1}. ",
+    "fr": "Branche : {0}. Modifications : {1}. "
+  },
+  "其中未跟踪的文件或目录有 {0} 项。": {
+    "en": "Untracked files or folders: {0}.",
+    "ja": "未追跡のファイル・フォルダーは{0}件。",
+    "ko": "추적되지 않은 항목 {0}개.",
+    "es": "Elementos sin seguimiento: {0}.",
+    "fr": "Éléments non suivis : {0}."
+  },
+  "没有找到可供分析的项目源文件。": {
+    "en": "No source files to analyze.",
+    "ja": "解析可能なソースなし。",
+    "ko": "분석할 소스 파일 없음.",
+    "es": "Sin archivos fuente para analizar.",
+    "fr": "Aucun fichier source à analyser."
+  },
+  "未找到能回答这个问题的源文件，请补充文件名或模块名。": {
+    "en": "No relevant source found. Specify a file or module.",
+    "ja": "該当なし。ファイル名かモジュール名を指定してください。",
+    "ko": "관련 소스 없음. 파일 또는 모듈 이름을 지정하세요.",
+    "es": "Indica el archivo o módulo pertinente.",
+    "fr": "Précisez le fichier ou le module à consulter."
+  },
+  "查阅文件": {
+    "en": "Files reviewed",
+    "ja": "参照ファイル",
+    "ko": "참조 파일",
+    "es": "Archivos consultados",
+    "fr": "Fichiers consultés"
+  },
+  "角色绑定发生了变化，请重新提问。": {
+    "en": "Character link changed. Ask again.",
+    "ja": "連携変更。もう一度質問してください。",
+    "ko": "연결 변경됨. 다시 질문하세요.",
+    "es": "Vínculo modificado. Repite la pregunta.",
+    "fr": "Lien modifié. Reposez la question."
+  },
+  "未找到绑定项目，请检查工作窗口和目录。": {
+    "en": "No linked project. Check the window and folder.",
+    "ja": "連携先とフォルダーを確認してください。",
+    "ko": "연결된 프로젝트 없음. 창과 폴더를 확인하세요.",
+    "es": "Sin proyecto. Revisa ventana y carpeta.",
+    "fr": "Aucun projet lié. Vérifiez la fenêtre et le dossier."
+  },
+  "绑定的项目目录不可用。": {
+    "en": "Linked project folder unavailable.",
+    "ja": "連携フォルダーが利用できません。",
+    "ko": "연결 폴더를 사용할 수 없습니다.",
+    "es": "Carpeta no disponible.",
+    "fr": "Dossier indisponible."
+  },
+  "项目 {0} 的主要目录和文件包括{1}。": {
+    "en": "Main items in {0}: {1}.",
+    "ja": "{0} の主な項目：{1}。",
+    "ko": "{0} 주요 항목: {1}.",
+    "es": "Elementos principales de {0}: {1}.",
+    "fr": "Principaux éléments de {0} : {1}."
+  },
+  "查询 Codex 技能或分析代码，请指定已绑定 Codex 的员工。": {
+    "en": "Choose a Codex employee to check skills or analyze code.",
+    "ja": "スキル照会やコード解析には Codex 担当者を指定してください。",
+    "ko": "스킬 조회나 코드 분석은 Codex 직원을 선택하세요.",
+    "es": "Elige un miembro de Codex para consultar habilidades o analizar código.",
+    "fr": "Choisissez un membre Codex pour les compétences ou l’analyse de code."
+  },
+  "有部分技能加载失败。": {
+    "en": "Some skills failed to load.",
+    "ja": "一部スキルの読み込み失敗。",
+    "ko": "일부 스킬 로드 실패.",
+    "es": "Algunas habilidades no se cargaron.",
+    "fr": "Certaines compétences n’ont pas été chargées."
+  },
+  "绑定已改变，查询结果已丢弃。": {
+    "en": "Link changed. Results discarded.",
+    "ja": "連携変更のため結果を破棄しました。",
+    "ko": "연결 변경으로 결과를 삭제했습니다.",
+    "es": "Cambio de vínculo. Resultados descartados.",
+    "fr": "Lien modifié. Résultats écartés."
+  },
+  "查询超时，原工作任务仍在后台独立运行。": {
+    "en": "Query timed out. Background task still running.",
+    "ja": "時間切れ。元の作業は続きます。",
+    "ko": "조회 시간 초과. 기존 작업은 계속됩니다.",
+    "es": "Consulta agotada. La tarea sigue en curso.",
+    "fr": "Délai dépassé. La tâche continue."
+  },
+  "只读查询失败，请检查工具安装、登录、模型或代理配置。": {
+    "en": "Query failed. Check tool installation, login, model and proxy.",
+    "ja": "照会失敗。ツール、ログイン、モデル、プロキシを確認してください。",
+    "ko": "조회 실패. 도구, 로그인, 모델, 프록시를 확인하세요.",
+    "es": "Consulta fallida. Revisa instalación, acceso, modelo y proxy.",
+    "fr": "Échec de la recherche. Vérifiez l’installation, la connexion, le modèle et le proxy."
+  },
+  "Lalo 拒绝请求（{0}），请检查会话状态。": {
+    "en": "Lalo rejected the request ({0}). Check the chat.",
+    "ja": "Lalo が拒否しました（{0}）。会話を確認してください。",
+    "ko": "Lalo 요청 거부({0}). 대화를 확인하세요.",
+    "es": "Lalo rechazó la solicitud ({0}). Revisa el chat.",
+    "fr": "Demande refusée par Lalo ({0}). Vérifiez la discussion."
+  },
+  "无法连接 Lalo 指挥台，请检查后端。派发超时请先核对进度。": {
+    "en": "Console offline. Check the server and verify progress before retrying.",
+    "ja": "接続失敗。再送前にサーバーと進捗を確認してください。",
+    "ko": "콘솔 연결 실패. 재시도 전 서버와 진행 상황을 확인하세요.",
+    "es": "Sin conexión. Revisa servidor y progreso antes de reintentar.",
+    "fr": "Console inaccessible. Vérifiez serveur et progression avant de réessayer."
+  },
+  "指挥台未连接，未派发。": {
+    "en": "Console offline. Nothing sent.",
+    "ja": "未接続のため未送信です。",
+    "ko": "콘솔 미연결. 미전송.",
+    "es": "Sin conexión. No se envió.",
+    "fr": "Console hors ligne. Aucun envoi."
+  },
+  "请通过审批面板选择选项。": {
+    "en": "Choose in the approval panel.",
+    "ja": "承認パネルで選択してください。",
+    "ko": "승인 패널에서 선택하세요.",
+    "es": "Elige en el panel de aprobación.",
+    "fr": "Choisissez dans le panneau de validation."
+  },
+  "未确认投递，请核对原窗口。": {
+    "en": "Delivery unconfirmed. Check the original window.",
+    "ja": "配信未確認。元の画面を確認してください。",
+    "ko": "전달 미확인. 기존 창을 확인하세요.",
+    "es": "Entrega sin confirmar. Revisa la ventana original.",
+    "fr": "Remise incertaine. Vérifiez la fenêtre d’origine."
+  },
+  "未收到入队回执，请先核对 Codex 原窗口，避免重复派发。": {
+    "en": "Queue unconfirmed. Check Codex before resending.",
+    "ja": "登録未確認。二重送信を避けるため Codex を確認してください。",
+    "ko": "대기 미확인. 재전송 전 Codex를 확인하세요.",
+    "es": "Cola sin confirmar. Revisa Codex antes de reenviar.",
+    "fr": "File non confirmée. Vérifiez Codex avant tout renvoi."
+  },
+  "请在桌面游戏端配置。": {
+    "en": "Configure in the desktop game.",
+    "ja": "デスクトップ版で設定してください。",
+    "ko": "데스크톱 게임에서 설정하세요.",
+    "es": "Configúralo en el juego de escritorio.",
+    "fr": "Configurez dans le jeu de bureau."
+  },
+  "请填写现有 Antigravity 会话 ID。": {
+    "en": "Enter an existing Antigravity chat ID.",
+    "ja": "既存の Antigravity 会話 ID を入力してください。",
+    "ko": "기존 Antigravity 대화 ID를 입력하세요.",
+    "es": "Introduce un ID de chat de Antigravity existente.",
+    "fr": "Indiquez un ID de discussion Antigravity existant."
+  },
+  "请填写本机项目目录的绝对路径。": {
+    "en": "Enter the absolute local project path.",
+    "ja": "ローカルプロジェクトの絶対パスを入力してください。",
+    "ko": "로컬 프로젝트의 절대 경로를 입력하세요.",
+    "es": "Introduce la ruta absoluta del proyecto local.",
+    "fr": "Saisissez le chemin absolu du projet local."
+  },
+  "请安装 agy 并启动新版 Lalo 后端。": {
+    "en": "Install agy and start the updated Lalo server.",
+    "ja": "agy を入れて新版 Lalo を起動してください。",
+    "ko": "agy 설치 후 새 Lalo 서버를 시작하세요.",
+    "es": "Instala agy e inicia el nuevo servidor Lalo.",
+    "fr": "Installez agy et lancez le nouveau serveur Lalo."
+  },
+  "角色绑定已改变，请重新打开并核对任务。": {
+    "en": "Link changed. Reopen and check the task.",
+    "ja": "連携変更。開き直してタスクを確認してください。",
+    "ko": "연결 변경됨. 작업을 다시 열어 확인하세요.",
+    "es": "Vínculo modificado. Vuelve a abrir y revisa la tarea.",
+    "fr": "Lien modifié. Rouvrez et vérifiez la tâche."
+  },
+  "请选择有效会话并填写任务。": {
+    "en": "Choose a valid chat and enter a task.",
+    "ja": "有効な会話とタスクを指定してください。",
+    "ko": "유효한 대화를 선택하고 작업을 입력하세요.",
+    "es": "Elige un chat válido y escribe la tarea.",
+    "fr": "Choisissez une discussion et saisissez une tâche."
+  },
+  "该会话正在执行或等待审批。": {
+    "en": "Chat busy or awaiting approval.",
+    "ja": "実行中または承認待ちです。",
+    "ko": "실행 중이거나 승인 대기 중입니다.",
+    "es": "Chat ocupado o pendiente de aprobación.",
+    "fr": "Discussion occupée ou en attente de validation."
+  },
+  "原窗口正在使用此会话，当前不支持排队。草稿已保留。": {
+    "en": "Chat in use. Cannot queue. Draft kept.",
+    "ja": "会話使用中。待ち行列は利用できません。下書きは保持しました。",
+    "ko": "사용 중이라 대기할 수 없습니다. 초안 유지됨.",
+    "es": "Chat en uso. Sin cola disponible. Borrador conservado.",
+    "fr": "Discussion utilisée. File indisponible. Brouillon conservé."
+  },
+  "原窗口排队沿用窗口模型，请清空模型覆盖后再确认。": {
+    "en": "Queue uses the original model. Clear the override first.",
+    "ja": "元のモデルで実行します。上書きを解除してください。",
+    "ko": "기존 모델을 사용합니다. 모델 재정의를 지우세요.",
+    "es": "La cola usa el modelo original. Quita el modelo alternativo.",
+    "fr": "La file utilise le modèle initial. Retirez la substitution."
+  },
+  "审批已变化，请刷新。": {
+    "en": "Approval changed. Refresh.",
+    "ja": "承認が変更されました。更新してください。",
+    "ko": "승인 변경됨. 새로 고침하세요.",
+    "es": "Aprobación modificada. Actualiza.",
+    "fr": "Validation modifiée. Actualisez."
+  },
+  "审批与员工绑定不一致，请重新召见。": {
+    "en": "Approval mismatch. Call the employee again.",
+    "ja": "担当者が一致しません。再度呼んでください。",
+    "ko": "승인 불일치. 다시 호출하세요.",
+    "es": "Aprobación no coincidente. Vuelve a llamar.",
+    "fr": "Validation incompatible. Rappelez le membre."
+  },
+  "审批状态已变化，请核对最新结果。": {
+    "en": "Approval changed. Check the latest result.",
+    "ja": "承認変更。最新結果を確認してください。",
+    "ko": "승인 변경됨. 최신 결과를 확인하세요.",
+    "es": "Aprobación modificada. Revisa el resultado.",
+    "fr": "Validation modifiée. Vérifiez le résultat."
+  },
+  "会话已移除。": {
+    "en": "Chat removed.",
+    "ja": "会話は削除されました。",
+    "ko": "대화 삭제됨.",
+    "es": "Chat eliminado.",
+    "fr": "Discussion supprimée."
+  },
+  "三国演义 · 鲁肃复命，江边验箭": {
+    "en": "Three Kingdoms · Lu Su reports by the river",
+    "ja": "三国志 · 川辺の魯粛の報告",
+    "ko": "삼국지 · 강가에서 보고하는 노숙",
+    "es": "Tres Reinos · Lu Su informa junto al río",
+    "fr": "Trois Royaumes · Lu Su fait son rapport"
+  },
+  "从周瑜的视角看，鲁肃复命，江边验箭。第四十六回。鲁肃回报取箭经过，手中验箭和岸边搬运合入同一画面。": {
+    "en": "Chapter 46, through Zhou Yu’s eyes. Lu Su explains how the arrows were obtained as they are inspected and unloaded.",
+    "ja": "第46回。周瑜の視点で、魯粛の報告と矢の検分、岸での荷下ろしを一場面に描きます。",
+    "ko": "46회. 주유의 시점에서 노숙의 보고와 화살 검수, 하역을 한 장면에 담았습니다.",
+    "es": "Capítulo 46. Zhou Yu escucha cómo consiguió Lu Su las flechas mientras las revisan y descargan.",
+    "fr": "Chapitre 46. Zhou Yu écoute Lu Su raconter la collecte des flèches pendant le contrôle et le déchargement."
+  },
+  "水浒传 · 段景住报失照夜玉狮子": {
+    "en": "Water Margin · Duan Jingzhu reports a stolen horse",
+    "ja": "水滸伝 · 段景住が照夜玉獅子の盗難を報告",
+    "ko": "수호전 · 단경주의 명마 도난 보고",
+    "es": "A la orilla del agua · El caballo robado",
+    "fr": "Au bord de l’eau · Le vol du cheval"
+  },
+  "从晁盖的视角看，段景住报失照夜玉狮子。第六十回。曾头市夺马，聚义厅听报。以套色木刻表现人物的火气。": {
+    "en": "Chapter 60. Chao Gai hears of the theft at Zengtou. Color woodcut conveys the anger in the hall.",
+    "ja": "第60回。晁蓋が聚義庁で曽頭市の馬の強奪を聞きます。多色木版で怒りを表現。",
+    "ko": "60회. 조개가 취의청에서 증두시의 말 도난 소식을 듣습니다. 다색 목판으로 분노를 표현했습니다.",
+    "es": "Capítulo 60. Chao Gai escucha a Duan Jingzhu narrar el robo en Zengtou. La xilografía en color transmite la ira.",
+    "fr": "Chapitre 60. Chao Gai écoute Duan Jingzhu relater le vol à Zengtou. La gravure sur bois en couleur exprime la colère."
+  },
+  "西游记 · 花果山群猴告急": {
+    "en": "Journey to the West · Alarm on Flower Fruit Mountain",
+    "ja": "西遊記 · 花果山の猿たちの訴え",
+    "ko": "서유기 · 화과산 원숭이의 호소",
+    "es": "Viaje al Oeste · Alarma en la montaña",
+    "fr": "Voyage vers l’Ouest · Alerte sur la montagne"
+  },
+  "从孙悟空的视角看，花果山群猴告急。第二回。悟空学艺归来，群猴诉说混世魔王掳走子侄。此时尚未取得金箍棒。": {
+    "en": "Chapter 2. Back from training and still without his staff, Wukong hears that the Demon King has taken the young monkeys.",
+    "ja": "第2回。修行から戻った悟空に猿たちが混世魔王の誘拐を訴えます。まだ如意棒はありません。",
+    "ko": "2회. 수련을 마친 오공에게 원숭이들이 혼세마왕의 납치 소식을 알립니다. 아직 여의봉은 없습니다.",
+    "es": "Capítulo 2. Wukong regresa sin su bastón y los monos le cuentan que el rey demonio raptó a las crías.",
+    "fr": "Chapitre 2. De retour sans son bâton, Wukong apprend que le roi démon a enlevé les jeunes singes."
+  },
+  "红楼梦 · 管事呈交旧账": {
+    "en": "Dream of the Red Chamber · The old accounts",
+    "ja": "紅楼夢 · 過去の帳簿",
+    "ko": "홍루몽 · 옛 장부 제출",
+    "es": "Sueño en el pabellón rojo · Las cuentas",
+    "fr": "Le Rêve dans le pavillon rouge · Les comptes"
+  },
+  "从探春的视角看，管事呈交旧账。第五十五回。将理家查例、取账和众人反应合为一幕。": {
+    "en": "Chapter 55. From Tanchun’s perspective, the review of household rules, the ledgers and the reactions unfold together.",
+    "ja": "第55回。探春の視点で家政の先例調査、帳簿の提出と周囲の反応を描きます。",
+    "ko": "55회. 탐춘의 시점에서 집안 관례 검토, 장부 제출과 사람들의 반응을 담았습니다.",
+    "es": "Capítulo 55. Tanchun revisa las normas domésticas y ve llegar los libros de cuentas y las reacciones.",
+    "fr": "Chapitre 55. Tanchun observe les règles de la maison, la remise des registres et les réactions."
+  },
+  "百年孤独 · 马孔多的糖果作坊交货": {
+    "en": "One Hundred Years of Solitude · Sweets from Macondo",
+    "ja": "百年の孤独 · マコンドの菓子工房",
+    "ko": "백년의 고독 · 마콘도의 과자 공방",
+    "es": "Cien años de soledad · Dulces de Macondo",
+    "fr": "Cent ans de solitude · Confiseries de Macondo"
+  },
+  "从乌尔苏拉的视角看，马孔多的糖果作坊交货。取材于布恩迪亚家的糖果和烘焙生意。呈样与动物投影是画面构想。": {
+    "en": "Úrsula receives a delivery from the Buendía family business. The samples and animal shadows are imagined.",
+    "ja": "ブエンディア家の菓子とパンの商いをウルスラの視点で描きます。見本と動物の影は創作です。",
+    "ko": "우르술라의 시점에서 부엔디아 가문의 제과 사업을 그렸습니다. 견본과 동물 그림자는 상상입니다.",
+    "es": "Úrsula recibe dulces del negocio familiar de los Buendía. Las muestras y las sombras de animales son imaginarias.",
+    "fr": "Úrsula reçoit les produits de la confiserie familiale Buendía. Les échantillons et les ombres animales sont imaginés."
+  },
+  "加勒比海盗 · 吉布斯在码头介绍新船员": {
+    "en": "Pirates of the Caribbean · New crew at the docks",
+    "ja": "カリブの海賊 · 波止場の新船員",
+    "ko": "캐리비안의 해적 · 부두의 신입 선원",
+    "es": "Piratas del Caribe · Nuevos tripulantes",
+    "fr": "Pirates des Caraïbes · Les recrues"
+  },
+  "从杰克船长的视角看，吉布斯在码头介绍新船员。取材于托尔图加招募船员的桥段，船员群像重新设计。": {
+    "en": "Through Captain Jack’s eyes, Gibbs introduces new sailors. The crew has been reimagined from the Tortuga recruitment scene.",
+    "ja": "ジャック船長の視点でギブスが新船員を紹介。トルトゥーガの募集場面から群像を再構成しました。",
+    "ko": "잭 선장의 시점에서 깁스가 선원을 소개합니다. 토르투가 모집 장면을 재구성했습니다.",
+    "es": "Jack ve a Gibbs presentar la nueva tripulación, reinterpretada a partir del reclutamiento en Tortuga.",
+    "fr": "Jack voit Gibbs présenter les recrues, réinventées à partir du recrutement à Tortuga."
+  },
+  "华尔街之狼 · 销售主管递上成交单": {
+    "en": "The Wolf of Wall Street · A deal is closed",
+    "ja": "ウルフ・オブ・ウォールストリート · 成約報告",
+    "ko": "더 울프 오브 월 스트리트 · 거래 보고",
+    "es": "El lobo de Wall Street · El trato",
+    "fr": "Le Loup de Wall Street · La transaction"
+  },
+  "从乔丹·贝尔福特的视角看，销售主管递上成交单。以电影中的长岛券商办公室为背景，报单瞬间为创作。": {
+    "en": "Jordan Belfort sees the sales manager deliver a trade slip. This imagined moment uses the film’s Long Island brokerage setting.",
+    "ja": "ベルフォートの視点で営業責任者が伝票を提出。映画のロングアイランドの証券会社を舞台にした創作です。",
+    "ko": "벨포트의 시점에서 영업 책임자가 전표를 제출합니다. 영화의 롱아일랜드 증권사를 배경으로 한 창작입니다.",
+    "es": "Belfort recibe una orden del jefe de ventas. Escena imaginada en la oficina de Long Island de la película.",
+    "fr": "Belfort reçoit un bordereau du directeur commercial. Scène imaginée dans les bureaux de Long Island du film."
+  },
+  "古希腊 · 菲狄亚斯呈报卫城工程": {
+    "en": "Ancient Greece · Phidias reports on the Acropolis",
+    "ja": "古代ギリシャ · アクロポリス工事報告",
+    "ko": "고대 그리스 · 아크로폴리스 공사 보고",
+    "es": "Grecia antigua · Las obras de la Acrópolis",
+    "fr": "Grèce antique · Les travaux de l’Acropole"
+  },
+  "从伯里克利的视角看，菲狄亚斯呈报卫城工程。依据普鲁塔克关于工程主持者的记述，现场看浮雕为推想。": {
+    "en": "Pericles hears Phidias’s report. Plutarch describes the project leadership. The relief inspection is imagined.",
+    "ja": "ペリクレスがフェイディアスの報告を聞きます。責任者はプルタルコスの記述に基づき、浮彫の検分は想像です。",
+    "ko": "페리클레스가 페이디아스의 보고를 듣습니다. 플루타르코스의 기록에 기반하며 부조 검수는 상상입니다.",
+    "es": "Pericles escucha a Fidias. Plutarco describe la dirección de la obra. La inspección del relieve es imaginaria.",
+    "fr": "Périclès écoute Phidias. Plutarque décrit la direction du chantier. L’examen du relief est imaginé."
+  },
+  "拿破仑 · 苏尔特指向普拉岑高地": {
+    "en": "Napoleon · Soult points to the Pratzen Heights",
+    "ja": "ナポレオン · プラッツェン高地を指すスルト",
+    "ko": "나폴레옹 · 프라첸 고지를 가리키는 술트",
+    "es": "Napoleón · Soult señala las alturas de Pratzen",
+    "fr": "Napoléon · Soult désigne le plateau de Pratzen"
+  },
+  "从拿破仑的视角看，苏尔特指向普拉岑高地。1805 年奥斯特里茨战役。根据战况重构会报瞬间。": {
+    "en": "Austerlitz, 1805. A briefing reconstructed from the course of battle, through Napoleon’s eyes.",
+    "ja": "1805年のアウステルリッツ。戦況からナポレオンの視点で報告を再構成。",
+    "ko": "1805년 아우스터리츠. 전황을 바탕으로 나폴레옹의 시점에서 보고를 재구성했습니다.",
+    "es": "Austerlitz, 1805. Reconstrucción del informe desde la perspectiva de Napoleón según el curso de la batalla.",
+    "fr": "Austerlitz, 1805. Rapport reconstitué du point de vue de Napoléon à partir du déroulement de la bataille."
+  },
+  "叶卡捷琳娜大帝 · 冬宫验收新藏画": {
+    "en": "Catherine the Great · New paintings at the Winter Palace",
+    "ja": "エカチェリーナ大帝 · 冬宮の新収蔵画",
+    "ko": "예카테리나 대제 · 겨울궁전의 새 그림",
+    "es": "Catalina la Grande · Nuevos cuadros en el Palacio de Invierno",
+    "fr": "Catherine la Grande · Nouvelles toiles au palais d’Hiver"
+  },
+  "从叶卡捷琳娜二世的视角看，冬宫验收新藏画。以 1764 年购入的画藏为据，冬景画、人物和开箱过程为推想。": {
+    "en": "Catherine II inspects the collection purchased in 1764. The winter landscape, figures and unpacking are imagined.",
+    "ja": "1764年購入の絵画を女帝の視点で検分。冬景色、人物、開梱は想像です。",
+    "ko": "1764년 구입한 소장품을 여제의 시점에서 봅니다. 겨울 풍경과 인물, 개봉은 상상입니다.",
+    "es": "Catalina II revisa la colección adquirida en 1764. El paisaje, las figuras y el desembalaje son imaginarios.",
+    "fr": "Catherine II inspecte la collection achetée en 1764. Le paysage hivernal, les personnages et le déballage sont imaginés."
+  },
+  "西西弗斯 · 赫尔墨斯回报巨石再度上山": {
+    "en": "Sisyphus · Hermes reports the ascent",
+    "ja": "シーシュポス · ヘルメスの報告",
+    "ko": "시시포스 · 헤르메스의 보고",
+    "es": "Sísifo · Hermes informa del ascenso",
+    "fr": "Sisyphe · Hermès annonce la montée"
+  },
+  "从哈迪斯的视角看，赫尔墨斯回报巨石再度上山。借黑绘陶瓶中四位人物的关系设计，回报情节为神话改编。": {
+    "en": "Hades hears that the rock is moving uphill again. This adaptation draws on four figures on a black-figure vase.",
+    "ja": "ハデスが岩の再上昇を聞きます。黒絵式陶器の四人を参考に神話を翻案しました。",
+    "ko": "하데스가 바위가 다시 올라간다는 보고를 받습니다. 흑색상 도기의 네 인물에서 착안한 각색입니다.",
+    "es": "Hades oye que la roca vuelve a subir. Adaptación inspirada en cuatro personajes de una vasija de figuras negras.",
+    "fr": "Hadès apprend que le rocher remonte. Adaptation inspirée des quatre personnages d’un vase à figures noires."
+  },
+  "桌面回执": {
+    "en": "Desktop receipt",
+    "ja": "デスクトップ応答",
+    "ko": "데스크톱 응답",
+    "es": "Acuse local",
+    "fr": "Accusé local"
+  },
+  "暂停派发": {
+    "en": "Dispatch on hold",
+    "ja": "送信保留",
+    "ko": "배정 보류",
+    "es": "Envío en pausa",
+    "fr": "Envoi suspendu"
+  },
+  "保持未发送": {
+    "en": "Not sent",
+    "ja": "未送信",
+    "ko": "미전송",
+    "es": "Sin enviar",
+    "fr": "Non envoyé"
+  },
+  "确认未生效": {
+    "en": "Confirmation failed",
+    "ja": "確定失敗",
+    "ko": "확정 실패",
+    "es": "Confirmación fallida",
+    "fr": "Confirmation échouée"
+  },
+  "无有效草稿，已变更、过期或当前不可派发": {
+    "en": "Draft changed, expired or unavailable",
+    "ja": "下書き変更、期限切れ、または送信不可",
+    "ko": "초안 변경, 만료 또는 전송 불가",
+    "es": "Borrador cambiado, caducado o no disponible",
+    "fr": "Brouillon modifié, expiré ou indisponible"
+  },
+  "语音确认": {
+    "en": "Voice confirmation",
+    "ja": "音声確認",
+    "ko": "음성 확인",
+    "es": "Confirmación por voz",
+    "fr": "Confirmation vocale"
+  },
+  "已在场": {
+    "en": "Already here",
+    "ja": "在席中",
+    "ko": "이미 도착",
+    "es": "Presente",
+    "fr": "Déjà là"
+  },
+  "切换角色": {
+    "en": "Switch character",
+    "ja": "キャラクター切替",
+    "ko": "캐릭터 변경",
+    "es": "Cambiar personaje",
+    "fr": "Changer de personnage"
+  },
+  "保存绑定": {
+    "en": "Save link",
+    "ja": "連携保存",
+    "ko": "연결 저장",
+    "es": "Guardar vínculo",
+    "fr": "Enregistrer le lien"
+  },
+  "执行状态": {
+    "en": "Task status",
+    "ja": "実行状態",
+    "ko": "실행 상태",
+    "es": "Estado",
+    "fr": "État"
+  },
+  "后台回报": {
+    "en": "Server update",
+    "ja": "サーバー報告",
+    "ko": "서버 보고",
+    "es": "Informe del servidor",
+    "fr": "Rapport serveur"
+  },
+  "保留旧草稿": {
+    "en": "Keep draft",
+    "ja": "下書き保持",
+    "ko": "초안 유지",
+    "es": "Conservar borrador",
+    "fr": "Conserver le brouillon"
+  },
+  "新任务未派发": {
+    "en": "New task not sent",
+    "ja": "新規タスク未送信",
+    "ko": "새 작업 미전송",
+    "es": "Tarea sin enviar",
+    "fr": "Nouvelle tâche non envoyée"
+  },
+  "任务草稿": {
+    "en": "Task draft",
+    "ja": "下書き",
+    "ko": "작업 초안",
+    "es": "Borrador",
+    "fr": "Brouillon"
+  },
+  "展示审批": {
+    "en": "Show approval",
+    "ja": "承認表示",
+    "ko": "승인 표시",
+    "es": "Mostrar aprobación",
+    "fr": "Afficher la validation"
+  },
+  "项目汇报": {
+    "en": "Project report",
+    "ja": "プロジェクト報告",
+    "ko": "프로젝트 보고",
+    "es": "Informe del proyecto",
+    "fr": "Rapport de projet"
+  },
+  "进入会议室": {
+    "en": "Enter meeting room",
+    "ja": "入室",
+    "ko": "회의실 입장",
+    "es": "Entrar en la sala",
+    "fr": "Entrer en salle"
+  },
+  "只读查询": {
+    "en": "Read-only lookup",
+    "ja": "読み取り専用照会",
+    "ko": "읽기 전용 조회",
+    "es": "Consulta de solo lectura",
+    "fr": "Recherche en lecture seule"
+  },
+  "查询结果": {
+    "en": "Query result",
+    "ja": "照会結果",
+    "ko": "조회 결과",
+    "es": "Resultado",
+    "fr": "Résultat"
+  },
+  "老板打字": {
+    "en": "Typed input",
+    "ja": "文字入力",
+    "ko": "텍스트 입력",
+    "es": "Texto escrito",
+    "fr": "Saisie"
+  },
+  "老板语音": {
+    "en": "Voice input",
+    "ja": "音声入力",
+    "ko": "음성 입력",
+    "es": "Entrada de voz",
+    "fr": "Entrée vocale"
+  },
+  "发送至语音模型": {
+    "en": "Sent to voice model",
+    "ja": "音声モデルへ送信",
+    "ko": "음성 모델 전송",
+    "es": "Enviado al modelo de voz",
+    "fr": "Envoyé au modèle vocal"
+  },
+  "转写超时": {
+    "en": "Transcription timeout",
+    "ja": "文字起こし時間切れ",
+    "ko": "전사 시간 초과",
+    "es": "Transcripción agotada",
+    "fr": "Délai de transcription dépassé"
+  },
+  "口令识别": {
+    "en": "Command recognized",
+    "ja": "コマンド認識",
+    "ko": "명령 인식",
+    "es": "Orden reconocida",
+    "fr": "Commande reconnue"
+  },
+  "模型响应失败": {
+    "en": "Model response failed",
+    "ja": "モデル応答失敗",
+    "ko": "모델 응답 실패",
+    "es": "Error del modelo",
+    "fr": "Échec du modèle"
+  },
+  "迟到转写": {
+    "en": "Late transcript",
+    "ja": "遅延文字起こし",
+    "ko": "지연 전사",
+    "es": "Transcripción tardía",
+    "fr": "Transcription tardive"
+  },
+  "角色回答": {
+    "en": "Character reply",
+    "ja": "回答",
+    "ko": "캐릭터 답변",
+    "es": "Respuesta",
+    "fr": "Réponse"
+  },
+  "服务错误": {
+    "en": "Service error",
+    "ja": "サービスエラー",
+    "ko": "서비스 오류",
+    "es": "Error de servicio",
+    "fr": "Erreur de service"
+  },
+  "口令已处理，跳过重复工具": {
+    "en": "Command handled, duplicate tool skipped",
+    "ja": "処理済みのため重複ツールを省略",
+    "ko": "처리된 명령, 중복 도구 생략",
+    "es": "Orden procesada, duplicado omitido",
+    "fr": "Commande traitée, doublon ignoré"
+  },
+  "工具请求": {
+    "en": "Tool request",
+    "ja": "ツール要求",
+    "ko": "도구 요청",
+    "es": "Solicitud de herramienta",
+    "fr": "Demande d’outil"
+  },
+  "工具结果": {
+    "en": "Tool result",
+    "ja": "ツール結果",
+    "ko": "도구 결과",
+    "es": "Resultado de herramienta",
+    "fr": "Résultat de l’outil"
+  },
+  "连接异常": {
+    "en": "Connection error",
+    "ja": "接続エラー",
+    "ko": "연결 오류",
+    "es": "Error de conexión",
+    "fr": "Erreur de connexion"
+  },
+  "模型草稿": {
+    "en": "Model draft",
+    "ja": "モデル下書き",
+    "ko": "모델 초안",
+    "es": "Borrador del modelo",
+    "fr": "Brouillon du modèle"
+  },
+  "演示": {
+    "en": "Presentation",
+    "ja": "発表",
+    "ko": "발표",
+    "es": "Presentación",
+    "fr": "Présentation"
+  },
+  "召见": {
+    "en": "Call",
+    "ja": "呼び出し",
+    "ko": "호출",
+    "es": "Llamada",
+    "fr": "Appel"
+  },
+  "语音就绪": {
+    "en": "Voice ready",
+    "ja": "音声準備完了",
+    "ko": "음성 준비됨",
+    "es": "Voz lista",
+    "fr": "Voix prête"
+  },
+  "对话结束": {
+    "en": "Chat ended",
+    "ja": "会話終了",
+    "ko": "대화 종료",
+    "es": "Fin del chat",
+    "fr": "Fin de discussion"
+  },
+  "派发请求": {
+    "en": "Dispatch request",
+    "ja": "送信要求",
+    "ko": "배정 요청",
+    "es": "Solicitud de envío",
+    "fr": "Demande d’envoi"
+  },
+  "派发失败": {
+    "en": "Dispatch failed",
+    "ja": "送信失敗",
+    "ko": "배정 실패",
+    "es": "Envío fallido",
+    "fr": "Échec de l’envoi"
+  },
+  "后台接收": {
+    "en": "Server received",
+    "ja": "サーバー受信",
+    "ko": "서버 접수",
+    "es": "Recibido",
+    "fr": "Réception serveur"
+  },
+  "审批回执": {
+    "en": "Approval receipt",
+    "ja": "承認応答",
+    "ko": "승인 응답",
+    "es": "Acuse de aprobación",
+    "fr": "Accusé de validation"
+  },
+  "。": {
+    "en": ".",
+    "ja": "。",
+    "ko": ".",
+    "es": ".",
+    "fr": "."
+  },
+  "，": {
+    "en": ", ",
+    "ja": "、",
+    "ko": ", ",
+    "es": ", ",
+    "fr": ", "
+  },
+  "、": {
+    "en": ", ",
+    "ja": "、",
+    "ko": ", ",
+    "es": ", ",
+    "fr": ", "
+  },
+  "？": {
+    "en": "?",
+    "ja": "？",
+    "ko": "?",
+    "es": "?",
+    "fr": " ?"
+  },
+  "老板，上午好！我来汇报一下进度。": {
+    "en": "Good morning! Here’s an update.",
+    "ja": "おはようございます。進捗をご報告します。",
+    "ko": "좋은 아침입니다! 진행 상황을 보고합니다.",
+    "es": "¡Buenos días! Te cuento los avances.",
+    "fr": "Bonjour ! Voici les dernières nouvelles."
+  },
+  "语音消息的顺序已经修好了。": {
+    "en": "Voice messages now play in order.",
+    "ja": "音声メッセージの順序を修正しました。",
+    "ko": "음성 메시지 순서를 수정했습니다.",
+    "es": "Ya se corrigió el orden de los mensajes de voz.",
+    "fr": "L’ordre des messages vocaux est corrigé."
+  },
+  "十九项测试，全部通过。": {
+    "en": "All 19 tests passed.",
+    "ja": "19件のテストがすべて通りました。",
+    "ko": "테스트 19개가 모두 통과했습니다.",
+    "es": "Pasaron las 19 pruebas.",
+    "fr": "Les 19 tests ont réussi."
+  },
+  "要不要我现在演示一下？": {
+    "en": "Would you like a demo?",
+    "ja": "今お見せしますか？",
+    "ko": "지금 보여 드릴까요?",
+    "es": "¿Quieres una demostración?",
+    "fr": "Voulez-vous une démonstration ?"
+  },
+  "打断汇报": {
+    "en": "Interrupt",
+    "ja": "中断",
+    "ko": "중단",
+    "es": "Interrumpir",
+    "fr": "Interrompre"
+  },
+  "汇报中": {
+    "en": "Reporting",
+    "ja": "報告中",
+    "ko": "보고 중",
+    "es": "Informando",
+    "fr": "Présentation"
+  },
+  "让我想一想…": {
+    "en": "Let me think…",
+    "ja": "考えます…",
+    "ko": "생각해 볼게요…",
+    "es": "Déjame pensar…",
+    "fr": "Je réfléchis…"
+  },
+  "我在听。": {
+    "en": "I’m listening.",
+    "ja": "聞いています。",
+    "ko": "듣고 있어요.",
+    "es": "Te escucho.",
+    "fr": "Je vous écoute."
+  },
+  "等你拍板。": {
+    "en": "Your call.",
+    "ja": "ご判断をお願いします。",
+    "ko": "결정해 주세요.",
+    "es": "Tú decides.",
+    "fr": "À vous de décider."
+  },
+  "声音加载失败，请重新打开页面。": {
+    "en": "Audio failed. Reopen the page.",
+    "ja": "音声を読み込めません。開き直してください。",
+    "ko": "음성 오류. 페이지를 다시 여세요.",
+    "es": "Error de audio. Vuelve a abrir la página.",
+    "fr": "Erreur audio. Rouvrez la page."
+  },
+  "秘书": {
+    "en": "Assistant",
+    "ja": "秘書",
+    "ko": "비서",
+    "es": "Asistente",
+    "fr": "Assistant"
+  },
+  "老板，先听团队进展，还是安排新任务？": {
+    "en": "Team update or a new task first?",
+    "ja": "進捗報告と新規タスク、どちらから始めますか？",
+    "ko": "팀 보고와 새 작업 중 무엇부터 할까요?",
+    "es": "¿Revisamos el progreso o asignamos una tarea?",
+    "fr": "Un bilan d’équipe ou une nouvelle tâche ?"
+  },
+  "老板，今天的进展整理好了。要听我汇报吗？": {
+    "en": "Today’s update is ready. Shall I start?",
+    "ja": "今日の報告ができました。始めますか？",
+    "ko": "오늘 보고가 준비됐습니다. 시작할까요?",
+    "es": "El informe de hoy está listo. ¿Empiezo?",
+    "fr": "Le rapport du jour est prêt. Je commence ?"
+  },
+  "向老板口头汇报当前窗口的真实进展，请调用 progress。": {
+    "en": "Call progress and give a spoken update on this window.",
+    "ja": "progress を呼び出し、このウィンドウの実際の進捗を口頭で報告してください。",
+    "ko": "progress를 호출하고 현재 창의 실제 진행 상황을 말해 주세요.",
+    "es": "Usa progress e informa por voz del progreso real de esta ventana.",
+    "fr": "Appelez progress et présentez oralement l’avancement réel de cette fenêtre."
+  },
+  "本机语音不可用": {
+    "en": "Local speech unavailable",
+    "ja": "ローカル音声が利用できません",
+    "ko": "로컬 음성 사용 불가",
+    "es": "Voz local no disponible",
+    "fr": "Voix locale indisponible"
+  },
+  "方案演示": {
+    "en": "Presentation",
+    "ja": "プレゼン",
+    "ko": "발표",
+    "es": "Presentación",
+    "fr": "Présentation"
+  },
+  "查询参数不完整，请再问一次。": {
+    "en": "Missing query details. Ask again.",
+    "ja": "情報不足です。もう一度質問してください。",
+    "ko": "조회 정보 부족. 다시 질문하세요.",
+    "es": "Faltan datos. Repite la pregunta.",
+    "fr": "Données manquantes. Reposez la question."
+  },
+  "需要对方主动领取，不能自动唤醒。": {
+    "en": "Manual pickup required. No automatic wake-up.",
+    "ja": "手動で受け取ってください。自動起動はできません。",
+    "ko": "직접 수령해야 합니다. 자동 시작 불가.",
+    "es": "Recogida manual, sin activación automática.",
+    "fr": "Retrait manuel, sans réveil automatique."
+  },
+  "已接入，请核对目标和目录。": {
+    "en": "Linked. Check the target and folder.",
+    "ja": "連携先とフォルダーを確認してください。",
+    "ko": "연결됨. 대상과 폴더를 확인하세요.",
+    "es": "Vinculado. Revisa destino y carpeta.",
+    "fr": "Liaison établie. Vérifiez la cible et le dossier."
+  },
+  "选择执行会话": {
+    "en": "Choose a chat",
+    "ja": "実行会話を選択",
+    "ko": "실행 대화 선택",
+    "es": "Elegir chat",
+    "fr": "Choisir une discussion"
+  },
+  "执行 Agent": {
+    "en": "Worker agent",
+    "ja": "実行エージェント",
+    "ko": "실행 에이전트",
+    "es": "Agente ejecutor",
+    "fr": "Agent exécutant"
+  },
+  "空闲": {
+    "en": "Idle",
+    "ja": "待機中",
+    "ko": "대기",
+    "es": "Disponible",
+    "fr": "Disponible"
+  },
+  "执行中": {
+    "en": "Running",
+    "ja": "実行中",
+    "ko": "실행 중",
+    "es": "En curso",
+    "fr": "En cours"
+  },
+  "等待审批": {
+    "en": "Awaiting approval",
+    "ja": "承認待ち",
+    "ko": "승인 대기",
+    "es": "Por aprobar",
+    "fr": "À valider"
+  }
+}

@@ -1,0 +1,29 @@
+﻿<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lalo Office · Codex 来汇报</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#362117;color:#fff8ec;font:15px/1.5 "Microsoft YaHei",sans-serif;overflow:hidden;user-select:none}
+#room,#stage,#shade{position:fixed;inset:0;width:100%;height:100%}
+#room{background:center/cover url(office.png);filter:blur(3px) brightness(.84);transform:scale(1.03)}
+#shade{background:linear-gradient(180deg,#1b100d55,transparent 20%,transparent 60%,#160e0aaa);pointer-events:none}
+header,footer{position:fixed;display:flex;align-items:center}header{top:28px;left:3%;right:3%;justify-content:space-between;text-shadow:0 2px 8px #0008}
+.brand{font:600 23px Georgia;letter-spacing:-.7px;display:flex;align-items:center;gap:11px}.brand em{color:#ffd899;font-weight:400}
+.logo{border:1px solid #fff7;border-radius:12px;width:38px;height:38px;display:grid;place-items:center;background:#351c1277}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#chip{display:flex;gap:10px;align-items:center;padding:8px 16px;border-radius:30px;background:#20191499;border:1px solid #ffecc03b;font-size:13px;backdrop-filter:blur(16px)}
+#chip i{width:7px;height:7px;border-radius:50%;background:#a2e7b2;box-shadow:0 0 10px #78ec94}
+footer{bottom:4.5%;width:100%;flex-direction:column;gap:19px;pointer-events:none}
+#caption{font-size:clamp(17px,1.55vw,26px);font-weight:500;text-shadow:0 2px 6px #1d0e08,0 1px 12px #150603;letter-spacing:.04em;text-align:center}
+#caption b{color:#ffdb9b;font:italic bold 20px Georgia;letter-spacing:0;margin-right:16px}
+nav{border:1px solid #fff4;background:#221e19d9;backdrop-filter:blur(20px);border-radius:40px;padding:6px;box-shadow:0 8px 30px #180d0a44;display:flex;align-items:center;gap:3px;pointer-events:auto}
+button{font:inherit;color:#fff8ec;display:flex;align-items:center;justify-content:center;gap:8px;background:none;border:0;border-radius:32px;padding:0 19px;height:44px;cursor:pointer;transition:.2s}
+button:hover,button[aria-pressed=true]{background:#ffffff20}button#play{background:#ffdfac;color:#412818;font-weight:bold}button#play:hover{background:#fff0d0}#zoom{padding:0;width:46px}hr{height:23px;width:1px;border:0;background:#fff4;margin:0 4px}
+#stage{cursor:grab;touch-action:none}#stage:active{cursor:grabbing}
+@media(max-width:600px){button{font-size:13px;padding:0 10px;gap:4px}nav{gap:0}#caption b{display:block;margin:0 0 4px}header{top:14px}.brand{font-size:19px}#chip{padding:6px 10px}.logo{display:none}}
+</style>
+<div id="room"></div><canvas id="stage" aria-label="拖动查看 Codex 的不同角度"></canvas><div id="shade"></div>
+<header><div class="brand"><span class="logo"><svg viewBox="0 0 24 24"><path d="M4 20V5l10-2v17M14 6h6v14M2 20h20M10 12v1"/></svg></span><span>Lalo <em>Office</em></span></div><div id="chip"><i></i>Codex <span id="state">待命中</span></div></header>
+<footer><div id="caption"><b>Codex</b><span id="line">老板，准备好听今天的汇报了吗？</span></div>
+<nav><button id="play"><svg viewBox="0 0 24 24"><path id="icon" d="M6 4L20 12L6 20Z" fill="currentColor"/></svg><span>开始汇报</span></button>
+<button id="listen"><svg viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-7v4"/></svg>倾听</button>
+<button id="think"><svg viewBox="0 0 24 24"><path d="M5 16a7 7 0 1 1 4 3l-5 2z"/><path d="M8 12h.1m4 0h.1m4 0h.1"/></svg>思考</button><hr>
+<button id="zoom" title="切换面部特写" aria-label="切换面部特写"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/><circle cx="12" cy="12" r="3"/></svg></button></nav></footer>
+<script src="actor.bundle.js"></script></html>

@@ -1,0 +1,90 @@
+﻿<style>
+#fishOpen{background:#ffdc94;color:#382815;font-weight:bold}
+#fishDesk{border:0;padding:0;background:transparent;color:#fff0ce;max-width:none;max-height:none;width:100%;height:100%;margin:0;font:16px/1.45 system-ui,sans-serif}
+#fishDesk::backdrop{background:#291d14 url('/media/office-empty.png') center/cover}
+#fishDesk[open]{display:grid;place-items:center;animation:deskTurn .48s ease-out}
+@keyframes deskTurn{from{opacity:0;transform:perspective(1400px) translateX(-22%) rotateY(17deg)}}
+@media(prefers-reduced-motion:reduce){#fishDesk[open]{animation:none}}
+#fishMonitor{background:linear-gradient(135deg,#243a30,#142820);border:10px solid #282623;border-bottom-width:20px;border-radius:18px;box-shadow:0 16px 60px #130c09aa;padding:clamp(10px,2vw,32px);display:flex;align-items:center;gap:clamp(12px,4vw,64px)}
+#fishMonitor h2{font:600 32px serif;margin:0}
+#fishMonitor button,#fishOpen{cursor:pointer}
+#fishMonitor aside button{display:block;border:1px solid #c9aa76;background:#304339;color:#fff2d5;border-radius:12px;margin:8px 0;padding:6px 12px;height:auto}
+#fishBoard{display:grid;grid-template-columns:repeat(15,1fr);width:min(62vw,74vh);aspect-ratio:1;background:#deb073;border:8px solid #986132;box-sizing:border-box;touch-action:manipulation}
+#fishBoard button{padding:0;border:0;width:100%;height:100%;min-width:0;border-radius:0;position:relative;background:linear-gradient(90deg,transparent calc(50% - .5px),#82562d 50%,transparent calc(50% + 1px)),linear-gradient(transparent calc(50% - .5px),#82562d 50%,transparent calc(50% + 1px))}
+#fishBoard button[data-stone]::after,#fishBoard button:enabled:hover::after{content:'';position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle at 33% 25%,#686868,#111 65%);box-shadow:1px 2px 3px #5438}
+#fishBoard button[data-stone="2"]::after{background:radial-gradient(circle at 33% 25%,#fff,#e3d8c6 72%)}
+#fishBoard button:enabled:hover::after{opacity:.35}
+@media(max-aspect-ratio:1/1){#fishMonitor{flex-direction:column-reverse}#fishBoard{width:min(85vw,56vh)}#fishMonitor aside{display:flex;align-items:center;gap:8px;flex-wrap:wrap;max-width:85vw}#fishMonitor h2{font-size:20px}}
+</style>
+<button type="button" id="fishOpen">摸摸鱼</button>
+<dialog id="fishDesk" aria-label="老板的电脑"><div id="fishMonitor">
+<aside><h2>五子棋</h2><p id="fishStatus" aria-live="polite"></p><button id="fishReset">重新开局</button><button id="fishClose">收起电脑</button></aside>
+<div id="fishBoard" aria-label="十五路棋盘"></div></div></dialog>
+<script>
+(()=>{
+ const get=id=>document.getElementById(id);
+ const open=get('fishOpen'), desk=get('fishDesk'), board=get('fishBoard'),status=get('fishStatus');
+ const toolbar=document.querySelector('footer nav');
+ if(toolbar)toolbar.append(open);
+ const size=15, cells=Array(size*size).fill(0), buttons=[];
+ const axes=[[1,0],[0,1],[1,1],[1,-1]];
+ let finished=false;
+ function run(index,player,dx,dy){
+   let count=0,x=index%size+dx,y=Math.floor(index/size)+dy;
+   while(x>=0&&x<size&&y>=0&&y<size&&cells[y*size+x]===player){
+     count++;x+=dx;y+=dy;
+   }
+   return count;
+ }
+ function lengths(index,player){
+   return axes.map(([dx,dy])=>1+run(index,player,dx,dy)+run(index,player,-dx,-dy));
+ }
+ function place(index,player){
+   cells[index]=player;
+   const cell=buttons[index];
+   cell.dataset.stone=player;
+   cell.disabled=true;
+   cell.setAttribute('aria-label',cell.title+(player===1?' '+officeText('黑棋'):' '+officeText('白棋')));
+   if(Math.max(...lengths(index,player))>=5){
+     status.textContent=player===1?officeText('五子连珠，你赢了！'):officeText('电脑五子连珠，白棋胜');
+   }else if(cells.every(Boolean)){
+     status.textContent=officeText('棋盘已满，和棋');
+   }else return;
+   finished=true;
+   buttons.forEach(button=>button.disabled=true);
+ }
+ function computerMove(){
+   let best=-1,bestScore=-Infinity;
+   cells.forEach((stone,index)=>{
+     if(stone)return;
+     const attack=lengths(index,2),block=lengths(index,1);
+     const weight=line=>line.reduce((sum,n)=>sum+8**n,0);
+     const score=(Math.max(...attack)>=5?2e6:Math.max(...block)>=5?1e6:0)
+       +weight(attack)+weight(block)*.95-Math.abs(index%size-7)-Math.abs(Math.floor(index/size)-7);
+     if(score>bestScore){best=index;bestScore=score}
+   });
+   return best;
+ }
+ for(let index=0;index<cells.length;index++){
+   const button=document.createElement('button');
+   button.title=String.fromCharCode(65+index%size)+(1+Math.floor(index/size));
+   button.onclick=()=>{
+     if(finished||cells[index])return;
+     place(index,1);
+     if(!finished)place(computerMove(),2);
+   };
+   board.append(button);buttons.push(button);
+ }
+ function reset(){
+   cells.fill(0);finished=false;
+   for(const cell of buttons){
+     delete cell.dataset.stone;cell.disabled=false;cell.setAttribute('aria-label',cell.title);
+   }
+   status.textContent=officeText('你执黑 · 轮到你落子');
+ }
+ open.onclick=()=>desk.showModal();
+ get('fishClose').onclick=()=>desk.close();
+ get('fishReset').onclick=reset;
+ reset();
+})();
+</script>

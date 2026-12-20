@@ -1,0 +1,18 @@
+﻿#desk,#deskToggle{position:fixed;z-index:5;right:3%;top:88px;background:#201b17ed;backdrop-filter:blur(24px);border:1px solid #ffe3bb40;color:#fff3dc;box-shadow:0 16px 44px #140c0638}
+#desk{width:min(344px,94vw);border-radius:22px;padding:18px;max-height:calc(100dvh - 115px);overflow:auto;font:14px/1.55 system-ui;scrollbar-width:thin;user-select:text;box-sizing:border-box}
+#desk .row{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+#desk strong{font-size:18px;margin-right:auto}
+#desk small{font-size:12px;color:#dbcdbb;display:block;overflow-wrap:anywhere}
+#desk #connection{color:#a8dabb}
+#desk button{font-size:13px;padding:7px 12px;background:#ffffff12;height:auto;white-space:normal}
+#desk button:hover{background:#ffffff24}
+#desk #dispatch,#desk #catchUp{background:#ffdb9c;color:#392818;font-weight:600}
+#desk #addWorker,#desk #dispatch{margin-left:auto}
+#desk input,#desk textarea,#desk select{width:100%;box-sizing:border-box;border:1px solid #edd5b53b;border-radius:10px;padding:9px;background:#181410;color:#fff7e8;font:inherit;margin-bottom:7px;user-select:text}
+#desk textarea{margin-top:12px;resize:vertical;min-height:86px}
+#desk #enroll,#desk section:not(:empty){border-top:1px solid #fff2;padding:10px 0}
+#desk p,#desk details{margin:6px 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
+#desk summary{cursor:pointer;color:#ffdcac}
+#desk #receipt{color:#ffdb9c}
+#desk section button{border-radius:10px;margin-top:5px;text-align:left;overflow-wrap:anywhere}
+@media(max-width:700px){#desk,#deskToggle{top:68px}#desk{max-height:calc(100dvh - 145px)}}
